@@ -157,4 +157,4 @@ Klik **Lihat** untuk halaman berkas di GitHub atau **Unduh** untuk berkas asli. 
 
 <!-- END GITHUB LINKS -->
 
-File render/screenshot pemeriksaan PDF dan folder sementara telah dibersihkan. Gambar pada `Hasil/` serta `Laporan/assets/` tetap dipertahankan karena dipakai oleh laporan dan kode pembangunnya.
+
