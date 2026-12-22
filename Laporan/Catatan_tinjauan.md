@@ -20,3 +20,5 @@ Penyajian notebook: 16 cell R dieksekusi ulang tanpa error dan 25 output PNG pad
 Revisi: cover tanpa tulisan draf, institusi kapital, serta In/Out G.16–G.17 diperiksa pada halaman hasil render. Kedua cell memakai arsip sumber yang tersedia dan menampilkan ukuran serta checksum tanpa isi log beridentitas. PDF terbaru berakhiran `_Revisi.pdf` karena PDF sebelumnya terkunci saat pembaruan.
 
 Tautan GitHub: Lampiran H memuat 32 data/dokumen dan seluruh 20 skrip R. Semua 104 target Lihat/Unduh ditemukan sebagai anotasi URI aktif pada PDF; nama berkas terkait pada tabel dan lampiran kode juga ditautkan. Notebook dan README memuat indeks yang sama.
+
+Pembersihan: 344 berkas pemeriksaan sementara (sekitar 49,92 MiB), folder tmp kosong, dan PDF versi lama dihapus. PDF `_Revisi.pdf` tetap menjadi versi utama. Aset rumus, logo, grafik, dan peta yang masih dipakai tidak dihapus.

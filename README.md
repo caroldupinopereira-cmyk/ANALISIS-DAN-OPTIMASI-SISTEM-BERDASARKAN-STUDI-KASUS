@@ -83,7 +83,7 @@ Draf laporan individu (90 halaman) tersedia di `Laporan/Laporan_Operasi_Riset_Ca
 
 Lampiran G menampilkan kode R lengkap dari 17 berkas yang dipakai untuk perhitungan, verifikasi, visualisasi, dan penyiapan sumber. Rujukan kode ditambahkan pada tabel dan gambar analisis. Blok kode pada Markdown sama dengan berkas .R asli; baris panjang dalam PDF dipenggal untuk tampilan.
 
-Revisi cover: tulisan draf dihapus dari cover dan nama kampus ditulis kapital. G.16 dan G.17 kini memuat cell kode serta output validasi sumber yang benar-benar dijalankan. PDF dengan akhiran `_Revisi.pdf` adalah versi terkini; PDF tanpa akhiran tersebut merupakan versi sebelumnya.
+Revisi cover: tulisan draf dihapus dari cover dan nama kampus ditulis kapital. G.16 dan G.17 kini memuat cell kode serta output validasi sumber yang benar-benar dijalankan. PDF dengan akhiran `_Revisi.pdf` adalah satu-satunya PDF laporan yang dipertahankan; versi sebelumnya telah dihapus.
 
 
 <!-- BEGIN GITHUB LINKS -->
@@ -156,3 +156,5 @@ Klik **Lihat** untuk halaman berkas di GitHub atau **Unduh** untuk berkas asli. 
 | Kode/lib/edmonds_karp.R | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/edmonds_karp.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/lib/edmonds_karp.R) |
 
 <!-- END GITHUB LINKS -->
+
+File render/screenshot pemeriksaan PDF dan folder sementara telah dibersihkan. Gambar pada `Hasil/` serta `Laporan/assets/` tetap dipertahankan karena dipakai oleh laporan dan kode pembangunnya.
