@@ -1,0 +1,14 @@
+[
+  {
+    "file": "november.txt",
+    "url_download": "https://raw.githubusercontent.com/Rajesh-Nair/Call-centre-timeseries-data-analysis/main/data/november.txt",
+    "retrieved_utc": "2026-12-22 04:12:45 UTC",
+    "md5": "423bc941963e02e89232da82fde84d4b"
+  },
+  {
+    "file": "documentation.pdf",
+    "url_download": "https://raw.githubusercontent.com/Rajesh-Nair/Call-centre-timeseries-data-analysis/main/data/documentation.pdf",
+    "retrieved_utc": "2026-12-22 04:13:01 UTC",
+    "md5": "97447cfe17363a13fd99a8de2b863893"
+  }
+]

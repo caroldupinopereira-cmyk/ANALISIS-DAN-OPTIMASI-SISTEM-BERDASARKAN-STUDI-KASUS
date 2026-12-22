@@ -1,0 +1,25 @@
+# File sementara dan hasil pemeriksaan tampilan
+/tmp/
+/Laporan/_qa/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+
+# Konfigurasi/kredensial lokal
+.env
+.env.*
+*.pem
+*.key
+
+# Log sumber dengan ID pelanggan dan nama petugas; gunakan ekstrak tanpa identitas
+/Data/Referensi/Teori_Antrian/Anonymous_Bank/november.txt
+
+# Arsip kandidat yang tidak dipakai pada analisis utama
+/Data/Referensi/Teori_Antrian/Bank_Ogun_Nigeria/
+/Data/Olahan/Teori_Antrian/bank_nigeria_baris_asli.csv

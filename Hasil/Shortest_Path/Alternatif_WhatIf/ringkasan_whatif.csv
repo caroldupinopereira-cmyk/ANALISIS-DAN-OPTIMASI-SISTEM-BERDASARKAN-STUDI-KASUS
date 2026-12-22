@@ -1,0 +1,4 @@
+"skenario","rute","jarak_km","tambahan_km","tambahan_persen","verifikasi_igraph_km"
+"dasar","A -> F -> H",11.0687090420681,0,0,11.0687090420681
+"koridor_FH_tidak_tersedia","A -> F -> G -> H",12.8924204298131,1.82371138774505,16.4762790386286,12.8924204298131
+"satu_segmen_fisik_ditutup","A -> F -> H",11.8216383621311,0.752929320063029,6.80232281110129,11.8216383621311

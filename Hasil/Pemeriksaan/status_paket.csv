@@ -1,0 +1,7 @@
+"paket","tersedia"
+"jsonlite",TRUE
+"sf",FALSE
+"igraph",TRUE
+"ggplot2",TRUE
+"readr",TRUE
+"dplyr",TRUE

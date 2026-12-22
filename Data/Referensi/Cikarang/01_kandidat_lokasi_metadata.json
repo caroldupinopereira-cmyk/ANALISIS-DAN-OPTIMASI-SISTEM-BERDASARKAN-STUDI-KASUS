@@ -1,0 +1,14 @@
+{
+  "sumber": "OpenStreetMap contributors via Overpass API",
+  "lisensi": "ODbL 1.0",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "query_file": "Data/Referensi/Cikarang/01_kandidat_lokasi.overpassql",
+  "bbox_south_west_north_east": [-6.34, 107.1, -6.26, 107.19],
+  "cakupan": "Kotak eksplorasi sekitar Jababeka; bukan batas administratif Cikarang",
+  "request_started_utc": "2026-12-22 00:09:42 UTC",
+  "retrieved_utc": "2026-12-22 00:10:29 UTC",
+  "osm_base": "2026-12-22T00:09:19Z",
+  "elements": 232,
+  "query_md5": "ceb7c354084296690d457cd9da1cbae1",
+  "data_md5": "323e511bf44ad6e516a5cfcff6c502fc"
+}

@@ -1,0 +1,106 @@
+{
+  "Kode/lib/antrian_mmc.R": {
+    "execution_count": 1,
+    "text": "",
+    "images": []
+  },
+  "Kode/09_teori_antrian.R": {
+    "execution_count": 2,
+    "text": "null device \n          1 \nnull device \n          1 \n                  skenario model  rho stabil        P0         Lq        Ls\n                     dasar M/M/1 0.80   TRUE 0.2000000  3.2000000  4.000000\n                     dasar M/M/2 0.40   TRUE 0.4285714  0.1523810  0.952381\n kedatangan_naik_20_persen M/M/1 0.96   TRUE 0.0400000 23.0400000 24.000000\n kedatangan_naik_20_persen M/M/2 0.48   TRUE 0.3513514  0.2874012  1.247401\n kedatangan_naik_50_persen M/M/1 1.20  FALSE        NA         NA        NA\n kedatangan_naik_50_persen M/M/2 0.60   TRUE 0.2500000  0.6750000  1.875000\n   Wq_menit   Ws_menit\n 16.0000000  20.000000\n  0.7619048   4.761905\n 96.0000000 100.000000\n  1.1975052   5.197505\n         NA         NA\n  2.2500000   6.250000\nPenurunan Wq dengan dua server: 95.2381 %\nNA pada model tidak stabil berarti indikator stasioner tidak tersedia.",
+    "images": [
+      "Hasil/Teori_Antrian/sensitivitas_waktu_tunggu.png",
+      "Hasil/Teori_Antrian/tabel_perbandingan_dasar.png"
+    ]
+  },
+  "Kode/14_bandingkan_data_antrian.R": {
+    "execution_count": 3,
+    "text": "null device \n          1 \nCikarang:\n mulai selesai jumlah_kendaraan durasi_jam lambda_per_jam angka_tabel_2_sumber\n 07:00   08:00              138          3       46.00000                  138\n 16:00   17:00              150          3       50.00000                  150\n 19:00   20:00              146          3       48.66667                  146\n rasio_tabel_2_vs_laju\n                     3\n                     3\n                     3\n  model       rho   Wq_menit Ws_menit\n1 M/M/1 0.6027778 1.13811189 1.888112\n2 M/M/2 0.3013889 0.07493301 0.824933\nBank pembanding:\n    tanggal     periode tipe jumlah_kedatangan dilayani hang_antrean\n 1999-11-09 12:00-13:00   PS                77       75            2\n layanan_valid contoh_timestamp_konsisten lambda_per_jam mu_estimasi_per_jam\n            75                         43             77            22.62633\n rata_tunggu_terlayani_menit rata_layanan_terlayani_menit cv_layanan\n                        0.34                     2.651778  0.8380924\n minimum_c_untuk_syarat_stabil_skenario\n                                      4\n                                      pemeriksaan jumlah\n                               Baris log November  41019\n                         Baris masuk antrean agen  38891\n                                PHANTOM dalam log    297\n              AGENT dengan start sebelum VRU exit  11262\n AGENT kohor dengan waktu layanan tidak konsisten      0\n                Contoh kejadian timestamp lengkap     30\n  model      rho stabil Wq_menit\n1 M/M/1 3.403115  FALSE       NA\n2 M/M/2 1.701557  FALSE       NA",
+    "images": [
+      "Hasil/Teori_Antrian/Data_Sekunder/kedatangan_cikarang.png"
+    ]
+  },
+  "Kode/04_pilih_titik_cikarang.R": {
+    "execution_count": 4,
+    "text": "null device \n          1 \n8 titik tersimpan. Seluruhnya dalam satu komponen berarah pada audit awal.\n label                                            nama  latitude longitude\n     A           Titik jalan sekitar Cikarang Dry Port -6.268096  107.1685\n     B Simpang Raya Cibarusah - Industri Pasir Gombong -6.289487  107.1526\n     C             Simpang Jababeka Raya - Jababeka IV -6.290113  107.1409\n     D       Simpang Inspeksi Kalimalang - Jababeka IV -6.295153  107.1381\n     E     Simpang Industri Utara 1 - Industri Utara 2 -6.297468  107.1525\n     F           Simpang Industri Selatan - Niaga Raya -6.300174  107.1593\n     G    Simpang Kali Malang Jababeka - Tarum Barat 1 -6.318729  107.1603\n     H      Titik Cikarang Baru Raya sekitar objek Kao -6.321148  107.1694\nPeta menunjukkan posisi; belum memuat rute, jarak, atau hasil Dijkstra.",
+    "images": [
+      "Hasil/Shortest_Path/peta_8_titik.png"
+    ]
+  },
+  "Kode/05_susun_edges_cikarang.R": {
+    "execution_count": 5,
+    "text": "Hasil penyusunan Edges:\n                                  pemeriksaan jumlah\n                                   Way mentah  11992\n                           Way lolos saringan   5617\n                                Node dibatasi   1466\n Relasi restriction ditangani dengan eksklusi     13\n                   Arc jalan setelah saringan  66087\n                                  Titik studi      8\n                     Koridor berarah tersedia     23\n               Koridor berarah tidak tersedia      3\n             Komponen kuat graf delapan titik      1\n edge_id dari ke jarak_km\n      AB    A  B 4.250874\n      BA    B  A 8.041101\n      AF    A  F 6.184996\n      FA    F  A 6.237846\n      BC    B  C 2.098614\n      CB    C  B 5.232655\n      EB    E  B 3.401763\n      BF    B  F 3.004462\n      FB    F  B 2.396245\n      CD    C  D 3.636936\n      DC    D  C 4.803430\n      EC    E  C 6.356741\n      ED    E  D 8.958686\n      DG    D  G 3.680048\n      GD    G  D 3.678472\n      EF    E  F 1.063358\n      FE    F  E 1.063358\n      FG    F  G 4.298774\n      GF    G  F 3.784313\n      FH    F  H 4.883713\n      HF    H  F 5.331286\n      GH    G  H 2.408650\n      HG    H  G 1.353241\nJarak tersimpan tanpa pembulatan. Dijkstra A-H pada graf delapan titik belum dijalankan.",
+    "images": []
+  },
+  "Kode/06_visualisasi_edges_cikarang.R": {
+    "execution_count": 6,
+    "text": "null device \n          1 \nnull device \n          1 \nRingkasan CSV, tabel PNG, dan peta koridor disimpan.\n koridor arah_maju jarak_maju_km arah_balik jarak_balik_km\n     A-B    A -> B      4.250874     B -> A       8.041101\n     A-F    A -> F      6.184996     F -> A       6.237846\n     B-C    B -> C      2.098614     C -> B       5.232655\n     B-E    B -> E            NA     E -> B       3.401763\n     B-F    B -> F      3.004462     F -> B       2.396245\n     C-D    C -> D      3.636936     D -> C       4.803430\n     C-E    C -> E            NA     E -> C       6.356741\n     D-E    D -> E            NA     E -> D       8.958686\n     D-G    D -> G      3.680048     G -> D       3.678472\n     E-F    E -> F      1.063358     F -> E       1.063358\n     F-G    F -> G      4.298774     G -> F       3.784313\n     F-H    F -> H      4.883713     H -> F       5.331286\n     G-H    G -> H      2.408650     H -> G       1.353241",
+    "images": [
+      "Hasil/Shortest_Path/peta_koridor_studi.png",
+      "Hasil/Shortest_Path/tabel_jarak_koridor.png"
+    ]
+  },
+  "Kode/07_dijkstra_cikarang.R": {
+    "execution_count": 7,
+    "text": "null device \n          1 \nnull device \n          1 \nUrutan simpul permanen: A -> B -> F -> C -> E -> D -> G -> H \nRute optimum: A -> F -> H \nJarak: 11.068709042 km\n              metode  jarak_m\n  Dijkstra eksplisit 11068.71\n     igraph Dijkstra 11068.71\n igraph Bellman-Ford 11068.71\nRute igraph: A -> F -> H \n iterasi      dipilih    simpul_tetap d_A_km   d_B_km   d_C_km   d_D_km\n       0 inisialisasi                      0      Inf      Inf      Inf\n       1            A               A      0 4.250874      Inf      Inf\n       2            B             A B      0 4.250874 6.349488      Inf\n       3            F           A B F      0 4.250874 6.349488      Inf\n       4            C         A B F C      0 4.250874 6.349488 9.986424\n       5            E       A B F C E      0 4.250874 6.349488 9.986424\n       6            D     A B F C E D      0 4.250874 6.349488 9.986424\n       7            G   A B F C E D G      0 4.250874 6.349488 9.986424\n       8            H A B F C E D G H      0 4.250874 6.349488 9.986424\n   d_E_km   d_F_km   d_G_km   d_H_km\n      Inf      Inf      Inf      Inf\n      Inf 6.184996      Inf      Inf\n      Inf 6.184996      Inf      Inf\n 7.248354 6.184996 10.48377 11.06871\n 7.248354 6.184996 10.48377 11.06871\n 7.248354 6.184996 10.48377 11.06871\n 7.248354 6.184996 10.48377 11.06871\n 7.248354 6.184996 10.48377 11.06871\n 7.248354 6.184996 10.48377 11.06871",
+    "images": [
+      "Hasil/Shortest_Path/peta_rute_terpendek.png",
+      "Hasil/Shortest_Path/tabel_iterasi_dijkstra.png"
+    ]
+  },
+  "Kode/08_alternatif_whatif_cikarang.R": {
+    "execution_count": 8,
+    "text": "null device \n          1 \nnull device \n          1 \nJumlah lintasan sederhana: 12 \n peringkat                       rute jarak_km\n         1                A -> F -> H 11.06871\n         2           A -> B -> F -> H 12.13905\n         3           A -> F -> G -> H 12.89242\n         4      A -> B -> F -> G -> H 13.96276\n         5 A -> B -> C -> D -> G -> H 16.07512\nPenghematan terhadap pembanding (%): 8.817328 \n                  skenario             rute jarak_km tambahan_km\n                     dasar      A -> F -> H 11.06871   0.0000000\n koridor_FH_tidak_tersedia A -> F -> G -> H 12.89242   1.8237114\n satu_segmen_fisik_ditutup      A -> F -> H 11.82164   0.7529293\n tambahan_persen verifikasi_igraph_km\n        0.000000             11.06871\n       16.476279             12.89242\n        6.802323             11.82164\nSegmen ditutup: 1994926463 <-> 1994926461 ; way 188855538 ; Jalan Cikarang Baru Raya \nKoridor awal yang memakai segmen itu: FH ",
+    "images": [
+      "Hasil/Shortest_Path/Alternatif_WhatIf/perbandingan_rute.png",
+      "Hasil/Shortest_Path/Alternatif_WhatIf/tabel_whatif.png"
+    ]
+  },
+  "Kode/15_siapkan_maximum_flow.R": {
+    "execution_count": 9,
+    "text": "null device \n          1 \nUsulan kapasitas:\n edge_id kendaraan_dedicated ritase_per_kendaraan_per_hari\n      SA                   2                             5\n      SB                   2                             4\n      AB                   1                             5\n      AC                   1                             8\n      BC                   1                             3\n      BD                   3                             3\n      CD                   1                             4\n      CT                   2                             4\n      DT                   3                             4\n kapasitas_unit_per_hari\n                      10\n                       8\n                       5\n                       8\n                       3\n                       9\n                       4\n                       8\n                      12\nTotal kendaraan khusus pada seluruh link: 16 \nBelum menghitung maximum flow. Seluruh input kapasitas berstatus asumsi perencanaan.",
+    "images": [
+      "Hasil/Maximum_Flow/diagram_jaringan_usulan.png"
+    ]
+  },
+  "Kode/lib/edmonds_karp.R": {
+    "execution_count": 10,
+    "text": "",
+    "images": []
+  },
+  "Kode/16_maximum_flow.R": {
+    "execution_count": 11,
+    "text": "null device \n          1 \nnull device \n          1 \nnull device \n          1 \nIterasi dasar:\n iterasi           jalur_augmentasi  residual_sebelum tambahan_aliran\n       1           S -> A -> C -> T        10 | 8 | 8               8\n       2           S -> B -> D -> T        8 | 9 | 12               8\n       3      S -> A -> B -> D -> T     2 | 5 | 1 | 4               1\n       4 S -> A -> B -> C -> D -> T 1 | 4 | 3 | 4 | 3               1\n aliran_kumulatif memakai_arc_balik\n                8             FALSE\n               16             FALSE\n               17             FALSE\n               18             FALSE\nAliran dan residual:\n edge_id kapasitas_unit_per_hari aliran_unit_per_hari residual_maju\n      SA                      10                   10             0\n      SB                       8                    8             0\n      AB                       5                    2             3\n      AC                       8                    8             0\n      BC                       3                    1             2\n      BD                       9                    9             0\n      CD                       4                    1             3\n      CT                       8                    8             0\n      DT                      12                   10             2\n residual_balik\n             10\n              8\n              2\n              8\n              1\n              9\n              1\n              8\n             10\nMinimum cut:\n sisi_source         sisi_sink edge_cut kapasitas_cut\n           S A | B | C | D | T  SA | SB            18\nWhat-if:\n                         skenario total_kendaraan tambahan_kendaraan\n                            dasar              16                  0\n            tambah_1_kendaraan_DT              17                  1\n            tambah_1_kendaraan_SA              17                  1\n tambah_4_kendaraan_terkoordinasi              20                  4\n maximum_flow_unit_per_hari verifikasi_igraph minimum_cut jumlah_minimum_cut\n                         18                18          18                  1\n                         18                18          18                  1\n                         20                20          20                  2\n                         23                23          23                  2\n tambahan_unit_per_hari kenaikan_persen\n                      0         0.00000\n                      0         0.00000\n                      2        11.11111\n                      5        27.77778",
+    "images": [
+      "Hasil/Maximum_Flow/diagram_aliran_maksimum.png",
+      "Hasil/Maximum_Flow/tabel_iterasi_edmonds_karp.png",
+      "Hasil/Maximum_Flow/tabel_whatif.png"
+    ]
+  },
+  "Kode/17_rumus_laporan.R": {
+    "execution_count": 12,
+    "text": "Persamaan laporan selesai dirender.",
+    "images": [
+      "Laporan/assets/rumus/capacity.png",
+      "Laporan/assets/rumus/dijkstra.png",
+      "Laporan/assets/rumus/flow.png",
+      "Laporan/assets/rumus/hav1.png",
+      "Laporan/assets/rumus/hav2.png",
+      "Laporan/assets/rumus/little.png",
+      "Laporan/assets/rumus/mm1.png",
+      "Laporan/assets/rumus/mmc.png",
+      "Laporan/assets/rumus/mmc0.png",
+      "Laporan/assets/rumus/mmcq.png",
+      "Laporan/assets/rumus/residual.png"
+    ]
+  },
+  "Kode/00_periksa_lingkungan.R": {
+    "execution_count": 13,
+    "text": "Versi: R version 4.5.2 (2025-10-31 ucrt) \nWorking directory: C:/Users/Hype/Desktop/OneDrive/Documents/Matakulia Semester 3/Riset Operasi/Week 13 \n    paket tersedia\n jsonlite     TRUE\n       sf    FALSE\n   igraph     TRUE\n  ggplot2     TRUE\n    readr     TRUE\n    dplyr     TRUE\nPemeriksaan selesai. Status paket dan informasi sesi tersimpan di Hasil/Pemeriksaan ",
+    "images": []
+  },
+  "Kode/03_periksa_data_cikarang.R": {
+    "execution_count": 14,
+    "text": "           pemeriksaan jumlah\n        Kandidat objek    232\n      Kandidat bernama     49\n             Way jalan  11992\n         Node geometri  62883\n Referensi node hilang      0\n    Relasi restriction     13\nNama kandidat (maksimum 20):\n [1] \"Dynaplast DP06 Cikarang\"           \"PT. PRASTIWAHYU TUNAS ENGINEERING\"\n [3] \"PT Nissin Foods Indonesia\"         \"Sat Cikarang\"                     \n [5] \"PT. Chemco Harapan Nusantara\"      \"PT Samsung Electronic Indonesia\"  \n [7] \"Kao Indonesia\"                     \"Pabrik\"                           \n [9] \"Pabrik\"                            \"Pabrik\"                           \n[11] \"Pabrik\"                            \"Pabrik\"                           \n[13] \"Pabrik\"                            \"Pabrik\"                           \n[15] \"Pabrik\"                            \"Pabrik\"                           \n[17] \"Kawasan Industri Jababeka 3\"       \"Kawasan Industri Jababeka 2\"      \n[19] \"Kawasan Industri Jababeka 5\"       \"PLTGU Bekasi Power\"               \nKandidat belum merupakan 6-10 titik final. Jarak dan rute belum dihitung.",
+    "images": []
+  }
+}

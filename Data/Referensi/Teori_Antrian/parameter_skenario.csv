@@ -1,0 +1,7 @@
+skenario,lambda_per_jam,mu_per_server_per_jam,jumlah_server,jenis_data
+dasar,12,15,1,parameter_soal
+dasar,12,15,2,penambahan_server
+kedatangan_naik_20_persen,14.4,15,1,skenario_hipotetis
+kedatangan_naik_20_persen,14.4,15,2,skenario_hipotetis
+kedatangan_naik_50_persen,18,15,1,skenario_hipotetis
+kedatangan_naik_50_persen,18,15,2,skenario_hipotetis

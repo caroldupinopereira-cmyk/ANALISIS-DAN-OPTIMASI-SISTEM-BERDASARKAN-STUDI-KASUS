@@ -1,0 +1,15 @@
+{
+  "sumber": "OpenStreetMap contributors via Overpass API",
+  "lisensi": "ODbL 1.0",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "query_file": "Data/Referensi/Cikarang/02_jaringan_jalan.overpassql",
+  "bbox_south_west_north_east": [-6.34, 107.1, -6.26, 107.19],
+  "cakupan": "Kotak eksplorasi sekitar Jababeka; bukan batas administratif Cikarang",
+  "request_started_utc": null,
+  "retrieved_utc": "2026-12-22 00:11:26 UTC",
+  "recovered_from_saved_response": true,
+  "osm_base": "2026-12-22T00:10:17Z",
+  "elements": 74888,
+  "query_md5": "e70fbabe52741024e110517d80da2fd1",
+  "data_md5": "fe4d60709c0a79ff09872486426a4538"
+}

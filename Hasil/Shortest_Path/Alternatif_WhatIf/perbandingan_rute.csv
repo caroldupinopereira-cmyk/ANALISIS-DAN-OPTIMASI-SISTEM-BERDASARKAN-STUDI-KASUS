@@ -1,0 +1,3 @@
+"rute","edge_ids","jarak_m","jumlah_koridor","peringkat","jarak_km","tambahan_km_vs_optimum","tambahan_persen_vs_optimum","peran","penghematan_optimum_km","penghematan_optimum_persen_dari_pembanding"
+"A -> F -> H","AF | FH",11068.7090420681,2,1,11.0687090420681,0,0,"optimum",1.07033977249203,8.81732818479334
+"A -> B -> F -> H","AB | BF | FH",12139.0488145601,3,2,12.1390488145601,1.07033977249203,9.66996032169662,"pembanding_terpendek_selain_optimum",1.07033977249203,8.81732818479334

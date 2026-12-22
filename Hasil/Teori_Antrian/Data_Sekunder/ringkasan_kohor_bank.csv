@@ -1,0 +1,2 @@
+"tanggal","periode","tipe","jumlah_kedatangan","dilayani","hang_antrean","layanan_valid","contoh_timestamp_konsisten","lambda_per_jam","mu_estimasi_per_jam","rata_tunggu_terlayani_menit","rata_layanan_terlayani_menit","cv_layanan","minimum_c_untuk_syarat_stabil_skenario"
+"1999-11-09","12:00-13:00","PS",77,75,2,75,43,77,22.626330344423,0.34,2.65177777777778,0.838092363236664,4

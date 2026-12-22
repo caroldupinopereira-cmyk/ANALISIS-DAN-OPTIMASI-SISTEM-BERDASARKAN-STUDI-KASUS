@@ -1,0 +1,22 @@
+{
+  "nama": "Carol Dupino Pereira",
+  "nim": "52250051",
+  "status": "Draf untuk tinjauan penulis",
+  "PDF": "Laporan\\Laporan_Operasi_Riset_Carol_Dupino_Pereira.pdf",
+  "chapters": 6,
+  "appendices": 7,
+  "full_R_scripts": 17,
+  "checks": {
+    "queue_reference_max_abs_error": 4.61852778244065e-14,
+    "route_m": 11068.7090420681,
+    "flow_base": 18,
+    "flow_scenarios": [
+      18,
+      18,
+      20,
+      23
+    ],
+    "sample_bank_rows": 30
+  },
+  "note": "Identitas terisi. Verifikasi/tanda tangan pribadi dan presentasi belum diselesaikan."
+}

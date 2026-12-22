@@ -1,0 +1,5 @@
+"skenario","total_kendaraan","tambahan_kendaraan","maximum_flow_unit_per_hari","verifikasi_igraph","minimum_cut","jumlah_minimum_cut","tambahan_unit_per_hari","kenaikan_persen"
+"dasar",16,0,18,18,18,1,0,0
+"tambah_1_kendaraan_DT",17,1,18,18,18,1,0,0
+"tambah_1_kendaraan_SA",17,1,20,20,20,2,2,11.1111111111111
+"tambah_4_kendaraan_terkoordinasi",20,4,23,23,23,2,5,27.7777777777778

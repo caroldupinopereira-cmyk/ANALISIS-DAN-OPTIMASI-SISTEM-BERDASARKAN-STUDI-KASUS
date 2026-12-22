@@ -1,0 +1,7 @@
+"skenario","jenis_data","model","lambda_per_jam","mu_per_server_per_jam","jumlah_server","kapasitas_total_per_jam","rho","stabil","utilisasi_per_server","P0","P_tunggu","Lq","Ls","Wq_jam","Ws_jam","Wq_menit","Ws_menit"
+"dasar","parameter_soal","M/M/1",12,15,1,15,0.8,TRUE,0.8,0.2,0.8,3.2,4,0.266666666666667,0.333333333333333,16,20
+"dasar","penambahan_server","M/M/2",12,15,2,30,0.4,TRUE,0.4,0.428571428571429,0.228571428571429,0.152380952380952,0.952380952380952,0.0126984126984127,0.0793650793650794,0.761904761904762,4.76190476190476
+"kedatangan_naik_20_persen","skenario_hipotetis","M/M/1",14.4,15,1,15,0.96,TRUE,0.96,0.0399999999999999,0.96,23.04,24,1.6,1.66666666666667,96.0000000000002,100
+"kedatangan_naik_20_persen","skenario_hipotetis","M/M/2",14.4,15,2,30,0.48,TRUE,0.48,0.351351351351351,0.311351351351351,0.287401247401247,1.24740124740125,0.01995841995842,0.0866250866250866,1.1975051975052,5.1975051975052
+"kedatangan_naik_50_persen","skenario_hipotetis","M/M/1",18,15,1,15,1.2,FALSE,,,,,,,,,
+"kedatangan_naik_50_persen","skenario_hipotetis","M/M/2",18,15,2,30,0.6,TRUE,0.6,0.25,0.45,0.675,1.875,0.0375,0.104166666666667,2.25,6.25

@@ -1,0 +1,6 @@
+objek,url,tujuan_verifikasi,batas_kesimpulan
+Kawasan Jababeka,https://jababekaindustrial.com/contact/,Alamat pengelola kawasan di Cikarang Timur,Tidak menentukan batas resmi kawasan atau jarak jalan
+Cikarang Dry Port,https://cikarangdryport.com/?id=8,Fasilitas pergudangan dan logistik di Dry Port Raya Kota Jababeka,Tidak membuktikan pintu masuk OSM atau hubungan pengiriman antarperusahaan
+Kao Indonesia,https://www.kao.com/id/id/corporate/outline/profile/,Keberadaan fasilitas produksi dan pusat logistik di Cikarang,Tidak menyamakan poligon OSM Kao dengan fasilitas spesifik tanpa pemeriksaan koordinat
+OpenStreetMap,https://www.openstreetmap.org/copyright,Sumber data dan lisensi ODbL,Tidak menjamin kelengkapan atau kondisi akses terkini
+Overpass QL,https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL,Dokumentasi sintaks kueri,Bukan sumber kapasitas atau waktu antrean

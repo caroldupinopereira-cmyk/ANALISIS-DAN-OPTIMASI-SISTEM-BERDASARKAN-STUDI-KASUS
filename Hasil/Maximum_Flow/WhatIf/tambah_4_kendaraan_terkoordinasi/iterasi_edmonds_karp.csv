@@ -1,0 +1,5 @@
+"iterasi","jalur_augmentasi","residual_sebelum","tambahan_aliran","aliran_kumulatif","memakai_arc_balik"
+1,"S -> A -> C -> T","15 | 8 | 12",8,8,FALSE
+2,"S -> B -> C -> T","12 | 3 | 4",3,11,FALSE
+3,"S -> B -> D -> T","9 | 12 | 12",9,20,FALSE
+4,"S -> A -> B -> D -> T","7 | 5 | 3 | 3",3,23,FALSE

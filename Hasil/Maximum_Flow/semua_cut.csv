@@ -1,0 +1,17 @@
+"sisi_source","sisi_sink","edge_cut","kapasitas_cut"
+"S","A | B | C | D | T","SA | SB",18
+"A | S","B | C | D | T","SB | AB | AC",21
+"B | S","A | C | D | T","SA | BC | BD",22
+"A | B | S","C | D | T","AC | BC | BD",20
+"C | S","A | B | D | T","SA | SB | CD | CT",30
+"A | C | S","B | D | T","SB | AB | CD | CT",25
+"B | C | S","A | D | T","SA | BD | CD | CT",31
+"A | B | C | S","D | T","BD | CD | CT",21
+"D | S","A | B | C | T","SA | SB | DT",30
+"A | D | S","B | C | T","SB | AB | AC | DT",33
+"B | D | S","A | C | T","SA | BC | DT",25
+"A | B | D | S","C | T","AC | BC | DT",23
+"C | D | S","A | B | T","SA | SB | CT | DT",38
+"A | C | D | S","B | T","SB | AB | CT | DT",33
+"B | C | D | S","A | T","SA | CT | DT",30
+"A | B | C | D | S","T","CT | DT",20

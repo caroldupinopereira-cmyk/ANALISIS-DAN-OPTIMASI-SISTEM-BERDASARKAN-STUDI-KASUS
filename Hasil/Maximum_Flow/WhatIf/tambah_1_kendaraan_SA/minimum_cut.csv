@@ -1,0 +1,3 @@
+"sisi_source","sisi_sink","edge_cut","kapasitas_cut"
+"A | B | S","C | D | T","AC | BC | BD",20
+"A | B | C | D | S","T","CT | DT",20

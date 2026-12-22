@@ -1,0 +1,7 @@
+node,peran,keterangan,status
+S,source,Gudang asal skenario Cikarang,abstraksi_perencanaan_bukan_fasilitas_terverifikasi
+A,intermediate,Titik transit pertama,abstraksi_perencanaan
+B,intermediate,Titik transit kedua,abstraksi_perencanaan
+C,intermediate,Titik konsolidasi pertama,abstraksi_perencanaan
+D,intermediate,Titik konsolidasi kedua,abstraksi_perencanaan
+T,sink,Tujuan akhir skenario distribusi,abstraksi_perencanaan_bukan_fasilitas_terverifikasi

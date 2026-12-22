@@ -1,0 +1,10 @@
+"edge_id","dari","ke","kapasitas_unit_per_hari","iterasi","aliran_unit_per_hari","residual_maju","residual_balik","utilisasi_link","jenuh"
+"SA","S","A",15,4,12,3,12,0.8,FALSE
+"SB","S","B",8,4,8,0,8,1,TRUE
+"AB","A","B",5,4,4,1,4,0.8,FALSE
+"AC","A","C",8,4,8,0,8,1,TRUE
+"BC","B","C",3,4,3,0,3,1,TRUE
+"BD","B","D",9,4,9,0,9,1,TRUE
+"CD","C","D",4,4,3,1,3,0.75,FALSE
+"CT","C","T",8,4,8,0,8,1,TRUE
+"DT","D","T",12,4,12,0,12,1,TRUE

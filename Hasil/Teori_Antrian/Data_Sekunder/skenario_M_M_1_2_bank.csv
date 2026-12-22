@@ -1,0 +1,3 @@
+"model","lambda_per_jam","mu_per_server_per_jam","jumlah_server","kapasitas_total_per_jam","rho","stabil","utilisasi_per_server","P0","P_tunggu","Lq","Ls","Wq_jam","Ws_jam","Wq_menit","Ws_menit","catatan"
+"M/M/1",77,22.626330344423,1,22.626330344423,3.40311481481481,FALSE,,,,,,,,,,"skenario_kapasitas_hipotetis_bukan_model_operasi_bank_aktual"
+"M/M/2",77,22.626330344423,2,45.2526606888461,1.70155740740741,FALSE,,,,,,,,,,"skenario_kapasitas_hipotetis_bukan_model_operasi_bank_aktual"

@@ -1,0 +1,10 @@
+edge_id,dari,ke,kendaraan_dedicated,jam_operasi_per_hari,siklus_pulang_pergi_menit,unit_muatan_per_perjalanan,status_input,alasan_skenario
+SA,S,A,2,8,90,1,asumsi_perencanaan,Saluran awal pertama dengan siklus sedang
+SB,S,B,2,8,120,1,asumsi_perencanaan,Saluran awal kedua dengan siklus lebih panjang
+AB,A,B,1,8,90,1,asumsi_perencanaan,Pemindahan antartitik transit
+AC,A,C,1,8,60,1,asumsi_perencanaan,Saluran transit dengan siklus pendek
+BC,B,C,1,8,160,1,asumsi_perencanaan,Saluran penghubung dengan siklus panjang
+BD,B,D,3,8,160,1,asumsi_perencanaan,Tiga kendaraan khusus saluran bersiklus panjang
+CD,C,D,1,8,120,1,asumsi_perencanaan,Saluran transfer antartitik konsolidasi
+CT,C,T,2,8,120,1,asumsi_perencanaan,Dua kendaraan pengiriman akhir melalui C
+DT,D,T,3,8,120,1,asumsi_perencanaan,Tiga kendaraan pengiriman akhir melalui D
