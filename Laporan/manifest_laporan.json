@@ -4,7 +4,9 @@
   "status": "Draf untuk tinjauan penulis",
   "PDF": "Laporan\\Laporan_Operasi_Riset_Carol_Dupino_Pereira_Revisi.pdf",
   "chapters": 6,
-  "appendices": 7,
+  "appendices": 8,
+  "github_data_documents": 32,
+  "github_R_scripts": 20,
   "full_R_scripts": 17,
   "checks": {
     "queue_reference_max_abs_error": 4.61852778244065e-14,

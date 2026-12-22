@@ -1,0 +1,318 @@
+{
+  "repositori": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS",
+  "branch": "main",
+  "entries": [
+    {
+      "path": "Data/Olahan/Cikarang/Edges_koridor.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/Edges_koridor.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/Edges_koridor.csv"
+    },
+    {
+      "path": "Data/Olahan/Cikarang/Nodes_8_titik.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/Nodes_8_titik.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/Nodes_8_titik.csv"
+    },
+    {
+      "path": "Data/Olahan/Cikarang/audit_restriction.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/audit_restriction.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/audit_restriction.csv"
+    },
+    {
+      "path": "Data/Olahan/Cikarang/audit_saringan_jalan.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/audit_saringan_jalan.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/audit_saringan_jalan.csv"
+    },
+    {
+      "path": "Data/Olahan/Cikarang/inventaris_jalan.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/inventaris_jalan.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/inventaris_jalan.csv"
+    },
+    {
+      "path": "Data/Olahan/Cikarang/jaringan_koridor.rds",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/jaringan_koridor.rds",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/jaringan_koridor.rds"
+    },
+    {
+      "path": "Data/Olahan/Cikarang/jejak_segmen_edges.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/jejak_segmen_edges.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/jejak_segmen_edges.csv"
+    },
+    {
+      "path": "Data/Olahan/Cikarang/kandidat_lokasi.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/kandidat_lokasi.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/kandidat_lokasi.csv"
+    },
+    {
+      "path": "Data/Olahan/Cikarang/koridor_tidak_tersedia.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/koridor_tidak_tersedia.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/koridor_tidak_tersedia.csv"
+    },
+    {
+      "path": "Data/Olahan/Cikarang/rancangan_koridor.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/rancangan_koridor.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/rancangan_koridor.csv"
+    },
+    {
+      "path": "Data/Olahan/Maximum_Flow/kapasitas_usulan.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Maximum_Flow/kapasitas_usulan.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Maximum_Flow/kapasitas_usulan.csv"
+    },
+    {
+      "path": "Data/Olahan/Teori_Antrian/anonymous_bank_november_tanpa_identitas.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Teori_Antrian/anonymous_bank_november_tanpa_identitas.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Teori_Antrian/anonymous_bank_november_tanpa_identitas.csv"
+    },
+    {
+      "path": "Data/Olahan/Teori_Antrian/contoh_30_kejadian_bank.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Teori_Antrian/contoh_30_kejadian_bank.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Teori_Antrian/contoh_30_kejadian_bank.csv"
+    },
+    {
+      "path": "Data/Olahan/Teori_Antrian/kohor_bank_1999_11_09_12_13_PS.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Teori_Antrian/kohor_bank_1999_11_09_12_13_PS.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Teori_Antrian/kohor_bank_1999_11_09_12_13_PS.csv"
+    },
+    {
+      "path": "Data/Referensi/Cikarang/01_kandidat_lokasi.json",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/01_kandidat_lokasi.json",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/01_kandidat_lokasi.json"
+    },
+    {
+      "path": "Data/Referensi/Cikarang/01_kandidat_lokasi.overpassql",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/01_kandidat_lokasi.overpassql",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/01_kandidat_lokasi.overpassql"
+    },
+    {
+      "path": "Data/Referensi/Cikarang/01_kandidat_lokasi_metadata.json",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/01_kandidat_lokasi_metadata.json",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/01_kandidat_lokasi_metadata.json"
+    },
+    {
+      "path": "Data/Referensi/Cikarang/02_jaringan_jalan.json",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/02_jaringan_jalan.json",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/02_jaringan_jalan.json"
+    },
+    {
+      "path": "Data/Referensi/Cikarang/02_jaringan_jalan.overpassql",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/02_jaringan_jalan.overpassql",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/02_jaringan_jalan.overpassql"
+    },
+    {
+      "path": "Data/Referensi/Cikarang/02_jaringan_jalan_metadata.json",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/02_jaringan_jalan_metadata.json",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/02_jaringan_jalan_metadata.json"
+    },
+    {
+      "path": "Data/Referensi/Cikarang/PANDUAN_PENGAMBILAN.md",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/PANDUAN_PENGAMBILAN.md",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/PANDUAN_PENGAMBILAN.md"
+    },
+    {
+      "path": "Data/Referensi/Cikarang/sumber_verifikasi.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/sumber_verifikasi.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/sumber_verifikasi.csv"
+    },
+    {
+      "path": "Data/Referensi/Maximum_Flow/asumsi_armada_usulan.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Maximum_Flow/asumsi_armada_usulan.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Maximum_Flow/asumsi_armada_usulan.csv"
+    },
+    {
+      "path": "Data/Referensi/Maximum_Flow/nodes_usulan.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Maximum_Flow/nodes_usulan.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Maximum_Flow/nodes_usulan.csv"
+    },
+    {
+      "path": "Data/Referensi/Teori_Antrian/Anonymous_Bank/documentation.pdf",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/Anonymous_Bank/documentation.pdf",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/Anonymous_Bank/documentation.pdf"
+    },
+    {
+      "path": "Data/Referensi/Teori_Antrian/Anonymous_Bank/metadata_unduhan.json",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/Anonymous_Bank/metadata_unduhan.json",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/Anonymous_Bank/metadata_unduhan.json"
+    },
+    {
+      "path": "Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/Hoerunisa_Sukanta_2021.pdf",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/Hoerunisa_Sukanta_2021.pdf",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/Hoerunisa_Sukanta_2021.pdf"
+    },
+    {
+      "path": "Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/bukti_halaman_14.png",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/bukti_halaman_14.png",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/bukti_halaman_14.png"
+    },
+    {
+      "path": "Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/kedatangan_interval.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/kedatangan_interval.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/kedatangan_interval.csv"
+    },
+    {
+      "path": "Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/metadata_sumber.json",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/metadata_sumber.json",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/metadata_sumber.json"
+    },
+    {
+      "path": "Data/Referensi/Teori_Antrian/SUMBER.md",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SUMBER.md",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/SUMBER.md"
+    },
+    {
+      "path": "Data/Referensi/Teori_Antrian/parameter_skenario.csv",
+      "jenis": "Data/dokumen",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/parameter_skenario.csv",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/parameter_skenario.csv"
+    },
+    {
+      "path": "Kode/00_periksa_lingkungan.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/00_periksa_lingkungan.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/00_periksa_lingkungan.R"
+    },
+    {
+      "path": "Kode/02_ambil_data_cikarang.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/02_ambil_data_cikarang.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/02_ambil_data_cikarang.R"
+    },
+    {
+      "path": "Kode/03_periksa_data_cikarang.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/03_periksa_data_cikarang.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/03_periksa_data_cikarang.R"
+    },
+    {
+      "path": "Kode/04_pilih_titik_cikarang.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/04_pilih_titik_cikarang.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/04_pilih_titik_cikarang.R"
+    },
+    {
+      "path": "Kode/05_susun_edges_cikarang.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/05_susun_edges_cikarang.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/05_susun_edges_cikarang.R"
+    },
+    {
+      "path": "Kode/06_visualisasi_edges_cikarang.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/06_visualisasi_edges_cikarang.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/06_visualisasi_edges_cikarang.R"
+    },
+    {
+      "path": "Kode/07_dijkstra_cikarang.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/07_dijkstra_cikarang.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/07_dijkstra_cikarang.R"
+    },
+    {
+      "path": "Kode/08_alternatif_whatif_cikarang.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/08_alternatif_whatif_cikarang.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/08_alternatif_whatif_cikarang.R"
+    },
+    {
+      "path": "Kode/09_teori_antrian.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/09_teori_antrian.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/09_teori_antrian.R"
+    },
+    {
+      "path": "Kode/10_ambil_sumber_antrian_cikarang.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/10_ambil_sumber_antrian_cikarang.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/10_ambil_sumber_antrian_cikarang.R"
+    },
+    {
+      "path": "Kode/11_ambil_data_pembanding_antrian.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/11_ambil_data_pembanding_antrian.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/11_ambil_data_pembanding_antrian.R"
+    },
+    {
+      "path": "Kode/12_audit_data_sekunder_antrian.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/12_audit_data_sekunder_antrian.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/12_audit_data_sekunder_antrian.R"
+    },
+    {
+      "path": "Kode/13_ambil_callcenter_pembanding.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/13_ambil_callcenter_pembanding.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/13_ambil_callcenter_pembanding.R"
+    },
+    {
+      "path": "Kode/14_bandingkan_data_antrian.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/14_bandingkan_data_antrian.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/14_bandingkan_data_antrian.R"
+    },
+    {
+      "path": "Kode/15_siapkan_maximum_flow.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/15_siapkan_maximum_flow.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/15_siapkan_maximum_flow.R"
+    },
+    {
+      "path": "Kode/16_maximum_flow.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/16_maximum_flow.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/16_maximum_flow.R"
+    },
+    {
+      "path": "Kode/17_rumus_laporan.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/17_rumus_laporan.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/17_rumus_laporan.R"
+    },
+    {
+      "path": "Kode/19_jalankan_cells_R.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/19_jalankan_cells_R.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/19_jalankan_cells_R.R"
+    },
+    {
+      "path": "Kode/lib/antrian_mmc.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/antrian_mmc.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/lib/antrian_mmc.R"
+    },
+    {
+      "path": "Kode/lib/edmonds_karp.R",
+      "jenis": "Skrip R",
+      "lihat": "https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/edmonds_karp.R",
+      "unduh": "https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/lib/edmonds_karp.R"
+    }
+  ]
+}

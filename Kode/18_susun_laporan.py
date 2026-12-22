@@ -21,6 +21,8 @@ ROOT = Path.cwd()
 assert (ROOT/'Operasi_Riset.Rproj').exists(), 'Jalankan dari folder utama proyek.'
 OUT = ROOT/'Laporan'; OUT.mkdir(exist_ok=True)
 ID = json.loads((OUT/'identitas.json').read_text(encoding='utf-8'))
+LINKS=json.loads((OUT/'tautan_github.json').read_text(encoding='utf-8'))
+REPO=LINKS['repositori']
 def read(path):
     with (ROOT/path).open(encoding='utf-8-sig', newline='') as f: return list(csv.DictReader(f))
 def f(value, n=3):
@@ -64,6 +66,7 @@ def code(text): B.append(('code',text))
 def newpage(): B.append(('page',))
 
 h('RINGKASAN',1)
+p('[Repositori GitHub proyek]('+REPO+') — dataset dan seluruh skrip R dapat dibuka melalui Lampiran H.')
 p('Laporan individu ini menganalisis pelayanan, rute, dan kapasitas distribusi melalui tiga model yang saling melengkapi, tetapi dihitung secara terpisah. Parameter antrean berasal dari tugas; konteks rute menggunakan data jalan sekitar Jababeka, Cikarang; kapasitas aliran menggunakan skenario armada yang dinyatakan sebagai asumsi perencanaan.')
 p('Pada kedatangan 12 kendaraan/jam dan pelayanan 15 kendaraan/jam per server, penambahan server dari satu menjadi dua menurunkan rata-rata waktu tunggu dari 16 menjadi 0,761905 menit, atau 95,24%. Dijkstra pada delapan titik dan 23 koridor berarah menghasilkan rute A-F-H sepanjang 11,068709 km, lebih pendek 1,070340 km daripada pembanding A-B-F-H. Edmonds-Karp menghasilkan 18 unit muatan standar/hari, sama dengan minimum cut S-A dan S-B.')
 p('Data sekunder antrean meliputi sembilan interval SPBU Cikarang dan log kejadian call center bank di Israel. Kedua sumber dipakai untuk membahas audit satuan, kelengkapan timestamp, serta batas penerapan asumsi. Data bank tidak dipaksakan menjadi sistem satu atau dua server. Kapasitas armada dan parameter tugas tidak diklaim sebagai pengamatan aktual Cikarang.')
@@ -409,6 +412,18 @@ def code_reference(title):
         return 'Kode perhitungan/visualisasi: Lampiran '+CODE_REFS[m.group(1)]+'.'
     return None
 
+newpage(); h('LAMPIRAN H. TAUTAN GITHUB DATASET DAN SELURUH SKRIP R',1)
+p('[Buka repositori GitHub proyek]('+REPO+'). Klik Lihat untuk membuka halaman berkas dan Unduh untuk berkas aslinya. Tautan mengikuti cabang main dan membutuhkan koneksi internet.')
+p('CSV kecil umumnya dapat dipratinjau pada GitHub. CSV/JSON berukuran besar mungkin perlu diunduh; RDS adalah berkas R yang dibuka dengan readRDS(), bukan tabel pratinjau browser. Data sekunder dan dokumen sumber tetap mengikuti atribusi serta batas penggunaan pada laporan. Log bank mentah beridentitas tidak dipublikasikan.')
+for kind,title,number in [('Data/dokumen','Dataset dan dokumen pendukung','H.1'),('Skrip R','Seluruh skrip R','H.2')]:
+    h(number+' '+title,2)
+    rows=[[e['path'],'[Lihat]('+e['lihat']+')','[Unduh]('+e['unduh']+')'] for e in LINKS['entries'] if e['jenis']==kind]
+    groups=[rows[i:i+12] for i in range(0,len(rows),12)] if kind=='Data/dokumen' else [rows]
+    for j,group in enumerate(groups,1):
+        suffix=(' ('+str(j)+'/'+str(len(groups))+')') if len(groups)>1 else ''
+        table('Tabel '+number+' Tautan '+title.lower()+suffix,['Berkas','GitHub','Berkas asli'],group,[117,18,20],8.5)
+p('Skrip 11–12 merupakan audit kandidat Nigeria yang tidak dipakai pada analisis utama. Tautannya disertakan sebagai kelengkapan arsip kode, bukan rekomendasi menjalankannya dalam alur utama.')
+
 # ---------- Authoring PDF dan naskah sumber ----------
 for name,file in [('TNR','times.ttf'),('TNR-Bold','timesbd.ttf'),('TNR-Italic','timesi.ttf'),('TNR-BoldItalic','timesbi.ttf'),('Code','consola.ttf')]:
     pdfmetrics.registerFont(TTFont(name,str(Path('C:/Windows/Fonts')/file)))
@@ -426,7 +441,26 @@ styles.add(ParagraphStyle(name='CoverSmall',fontName='TNR',fontSize=12,leading=1
 styles.add(ParagraphStyle(name='CodeT',fontName='Code',fontSize=8.5,leading=11,spaceBefore=5,spaceAfter=7))
 
 def esc(text): return html.escape(str(text))
-def para(text,style='BodyT'): return Paragraph(esc(text),styles[style])
+from urllib.parse import quote
+PATH_URLS={e['path']:e['lihat'] for e in LINKS['entries']}
+for filepath in (ROOT/'Hasil').rglob('*'):
+    if filepath.is_file():
+        rel=filepath.relative_to(ROOT).as_posix(); PATH_URLS[rel]=REPO+'/blob/main/'+quote(rel,safe='/')
+pattern=re.compile(r'\[([^\]]+)\]\((https://[^)]+)\)|'+ '|'.join(re.escape(v) for v in sorted(PATH_URLS,key=len,reverse=True)))
+def rich_text(text):
+    value=str(text); chunks=[]; pos=0
+    for match in pattern.finditer(value):
+        chunks.append(esc(value[pos:match.start()]))
+        label,url=(match.group(1),match.group(2)) if match.group(1) else (match.group(0),PATH_URLS[match.group(0)])
+        chunks.append('<link href="'+html.escape(url,quote=True)+'" color="#164B75"><u>'+esc(label)+'</u></link>')
+        pos=match.end()
+    chunks.append(esc(value[pos:]));return ''.join(chunks)
+def md_links(text):
+    def repl(match):
+        if match.group(1):return match.group(0)
+        return '['+match.group(0)+']('+PATH_URLS[match.group(0)]+')'
+    return pattern.sub(repl,str(text))
+def para(text,style='BodyT'): return Paragraph(rich_text(text),styles[style])
 PAGE_W,PAGE_H=A4
 LEFT=30*mm; RIGHT=25*mm; TOP=25*mm; BOTTOM=23*mm
 WIDTH=PAGE_W-LEFT-RIGHT
@@ -462,7 +496,7 @@ def make_table(headers,rows,widths=None,size=9.5):
     headstyle=ParagraphStyle('Head',parent=cellstyle,fontName='TNR-Bold')
     data=[[Paragraph(esc(v),headstyle) for v in headers]]
     for row in rows:
-        data.append([Paragraph(esc(v),cellstyle) for v in row])
+        data.append([Paragraph(rich_text(v),cellstyle) for v in row])
     t=Table(data,colWidths=widths,repeatRows=1,hAlign='LEFT',splitByRow=1)
     cmds=[('BACKGROUND',(0,0),(-1,0),colors.HexColor('#E9ECEF')),('VALIGN',(0,0),(-1,-1),'TOP'),
           ('GRID',(0,0),(-1,-1),0.35,colors.HexColor('#D9D9D9')),('LEFTPADDING',(0,0),(-1,-1),5),
@@ -490,7 +524,7 @@ md=['# Analisis dan Optimasi Sistem Berdasarkan Studi Kasus','','![Logo ITSB](as
     f"Dosen: {ID['dosen']}",f"Status: {ID['status']}",'']
 for block in B:
     typ=block[0]
-    if typ=='p': story.append(para(block[1]));md += [block[1],'']
+    if typ=='p': story.append(para(block[1]));md += [md_links(block[1]),'']
     elif typ=='h': story.append(heading(block[1],block[2]));md += ['#'*block[2]+' '+block[1],'']
     elif typ=='chapter':
         story += [PageBreak(),heading(block[1]+'\n'+block[2],1)]
@@ -506,7 +540,7 @@ for block in B:
         _,title,headers,rows,widths,size=block
         story += [para(title,'TableCap'),make_table(headers,rows,widths,size),Spacer(1,5)]
         md += ['**'+title+'**','', '| '+' | '.join(headers)+' |', '| '+' | '.join(['---']*len(headers))+' |']
-        for row in rows: md.append('| '+' | '.join(str(v).replace('|','/').replace('\n',' ') for v in row)+' |')
+        for row in rows: md.append('| '+' | '.join(md_links(v).replace('|','/').replace('\n',' ') for v in row)+' |')
         md.append('')
         ref=code_reference(title)
         if ref: story.append(para(ref,'CaptionT'));md += [ref,'']
@@ -549,12 +583,14 @@ for block in B:
 
 (OUT/'Laporan_Operasi_Riset_Carol_Dupino_Pereira.md').write_text('\n'.join(md),encoding='utf-8')
 pdf=OUT/'Laporan_Operasi_Riset_Carol_Dupino_Pereira_Revisi.pdf'
-Report(pdf).multiBuild(story)
+import sys
+render_pdf=Path(sys.argv[1]) if len(sys.argv)>1 else pdf
+Report(render_pdf).multiBuild(story)
 manifest={'nama':ID['nama'],'nim':ID['nim'],'status':ID['status'],
- 'PDF':str(pdf.relative_to(ROOT)),'chapters':6,'appendices':7,'full_R_scripts':len(CODE_FILES),
+ 'PDF':str(pdf.relative_to(ROOT)),'chapters':6,'appendices':8,'github_data_documents':32,'github_R_scripts':20,'full_R_scripts':len(CODE_FILES),
  'checks':{'queue_reference_max_abs_error':max(float(v['selisih_absolut']) for v in qverify),
  'route_m':float(spverify[0]['jarak_m']),'flow_base':18,'flow_scenarios':[18,18,20,23],
  'sample_bank_rows':len(example)},'note':'Identitas terisi. Verifikasi/tanda tangan pribadi dan presentasi belum diselesaikan.'}
 (OUT/'manifest_laporan.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False),encoding='utf-8')
-print('PDF:',pdf)
+print('PDF:',render_pdf)
 print('Naskah Markdown:',OUT/'Laporan_Operasi_Riset_Carol_Dupino_Pereira.md')

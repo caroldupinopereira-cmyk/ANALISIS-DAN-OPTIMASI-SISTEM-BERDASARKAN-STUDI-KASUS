@@ -9,6 +9,8 @@ Status: Draf untuk tinjauan penulis
 
 # RINGKASAN
 
+[Repositori GitHub proyek](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS) — dataset dan seluruh skrip R dapat dibuka melalui Lampiran H.
+
 Laporan individu ini menganalisis pelayanan, rute, dan kapasitas distribusi melalui tiga model yang saling melengkapi, tetapi dihitung secara terpisah. Parameter antrean berasal dari tugas; konteks rute menggunakan data jalan sekitar Jababeka, Cikarang; kapasitas aliran menggunakan skenario armada yang dinyatakan sebagai asumsi perencanaan.
 
 Pada kedatangan 12 kendaraan/jam dan pelayanan 15 kendaraan/jam per server, penambahan server dari satu menjadi dua menurunkan rata-rata waktu tunggu dari 16 menjadi 0,761905 menit, atau 95,24%. Dijkstra pada delapan titik dan 23 koridor berarah menghasilkan rute A-F-H sepanjang 11,068709 km, lebih pendek 1,070340 km daripada pembanding A-B-F-H. Edmonds-Karp menghasilkan 18 unit muatan standar/hari, sama dengan minimum cut S-A dan S-B.
@@ -591,14 +593,14 @@ Snapshot basis OSM jalan: 2026-12-22T00:10:17Z. Waktu unduh arsip: 2026-12-22 00
 
 | Hasil | Berkas relatif terhadap folder tugas |
 | --- | --- |
-| Bobot koridor | Data/Olahan/Cikarang/Edges_koridor.csv |
-| Jejak seluruh segmen | Data/Olahan/Cikarang/jejak_segmen_edges.csv |
-| Asumsi kapasitas armada | Data/Referensi/Maximum_Flow/asumsi_armada_usulan.csv |
-| Kinerja antrean | Hasil/Teori_Antrian/perbandingan_dasar.csv |
-| Audit probabilitas antrean | Hasil/Teori_Antrian/verifikasi_birth_death.csv |
-| Verifikasi Dijkstra | Hasil/Shortest_Path/verifikasi_dijkstra.csv |
-| Aliran dan residual | Hasil/Maximum_Flow/aliran_dan_residual.csv |
-| Hasil semua cut | Hasil/Maximum_Flow/semua_cut.csv |
+| Bobot koridor | [Data/Olahan/Cikarang/Edges_koridor.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/Edges_koridor.csv) |
+| Jejak seluruh segmen | [Data/Olahan/Cikarang/jejak_segmen_edges.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/jejak_segmen_edges.csv) |
+| Asumsi kapasitas armada | [Data/Referensi/Maximum_Flow/asumsi_armada_usulan.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Maximum_Flow/asumsi_armada_usulan.csv) |
+| Kinerja antrean | [Hasil/Teori_Antrian/perbandingan_dasar.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Hasil/Teori_Antrian/perbandingan_dasar.csv) |
+| Audit probabilitas antrean | [Hasil/Teori_Antrian/verifikasi_birth_death.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Hasil/Teori_Antrian/verifikasi_birth_death.csv) |
+| Verifikasi Dijkstra | [Hasil/Shortest_Path/verifikasi_dijkstra.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Hasil/Shortest_Path/verifikasi_dijkstra.csv) |
+| Aliran dan residual | [Hasil/Maximum_Flow/aliran_dan_residual.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Hasil/Maximum_Flow/aliran_dan_residual.csv) |
+| Hasil semua cut | [Hasil/Maximum_Flow/semua_cut.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Hasil/Maximum_Flow/semua_cut.csv) |
 
 Data turunan OpenStreetMap diberi atribusi OpenStreetMap contributors dan mengikuti ketentuan ODbL: https://www.openstreetmap.org/copyright. Dokumentasi bank meminta atribusi dan pemberitahuan kepada pengelola; atribusi dicantumkan, tetapi asisten tidak mengirim pesan kepada pihak luar. Penulis perlu memperhatikan tindak lanjut tersebut ketika memakai data pada laporan akhir.
 
@@ -610,15 +612,15 @@ Buka Operasi_Riset.Rproj, kemudian jalankan skrip dari folder utama. Tidak diper
 
 | Tahap | Skrip R | Input dan output utama |
 | --- | --- | --- |
-| Antrean | Kode/09_teori_antrian.R | Parameter skenario → indikator, what-if, audit birth-death |
-| Pemilihan titik | Kode/04_pilih_titik_cikarang.R | Snapshot OSM → delapan titik |
-| Bobot koridor | Kode/05_susun_edges_cikarang.R | Geometri dan saringan → Edges dan jejak segmen |
-| Visual koridor | Kode/06_visualisasi_edges_cikarang.R | Objek jaringan → tabel dan peta |
-| Dijkstra | Kode/07_dijkstra_cikarang.R | Edges → iterasi, rute, verifikasi |
-| Alternatif | Kode/08_alternatif_whatif_cikarang.R | Jaringan → perbandingan dan penutupan |
-| Data sekunder | Kode/14_bandingkan_data_antrian.R | SPBU/log bank → audit, kohor, contoh 30 |
-| Kapasitas | Kode/15_siapkan_maximum_flow.R | Asumsi armada → kapasitas/hari |
-| Maximum Flow | Kode/16_maximum_flow.R | Kapasitas → augmentasi, residual, cut, what-if |
+| Antrean | [Kode/09_teori_antrian.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/09_teori_antrian.R) | Parameter skenario → indikator, what-if, audit birth-death |
+| Pemilihan titik | [Kode/04_pilih_titik_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/04_pilih_titik_cikarang.R) | Snapshot OSM → delapan titik |
+| Bobot koridor | [Kode/05_susun_edges_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/05_susun_edges_cikarang.R) | Geometri dan saringan → Edges dan jejak segmen |
+| Visual koridor | [Kode/06_visualisasi_edges_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/06_visualisasi_edges_cikarang.R) | Objek jaringan → tabel dan peta |
+| Dijkstra | [Kode/07_dijkstra_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/07_dijkstra_cikarang.R) | Edges → iterasi, rute, verifikasi |
+| Alternatif | [Kode/08_alternatif_whatif_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/08_alternatif_whatif_cikarang.R) | Jaringan → perbandingan dan penutupan |
+| Data sekunder | [Kode/14_bandingkan_data_antrian.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/14_bandingkan_data_antrian.R) | SPBU/log bank → audit, kohor, contoh 30 |
+| Kapasitas | [Kode/15_siapkan_maximum_flow.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/15_siapkan_maximum_flow.R) | Asumsi armada → kapasitas/hari |
+| Maximum Flow | [Kode/16_maximum_flow.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/16_maximum_flow.R) | Kapasitas → augmentasi, residual, cut, what-if |
 
 ```r
 source("Kode/09_teori_antrian.R")
@@ -689,7 +691,7 @@ if (candidate < d[v]) {
 # Berhenti ketika H permanen; telusuri p dari H kembali ke A.
 ```
 
-Cuplikan D.2 adalah pseudokode R untuk menjelaskan relaksasi, bukan skrip mandiri. Implementasi lengkap yang dapat dijalankan, penanganan pilihan simpul, dan penyimpanan tabel berada di Kode/07_dijkstra_cikarang.R.
+Cuplikan D.2 adalah pseudokode R untuk menjelaskan relaksasi, bukan skrip mandiri. Implementasi lengkap yang dapat dijalankan, penanganan pilihan simpul, dan penyimpanan tabel berada di [Kode/07_dijkstra_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/07_dijkstra_cikarang.R).
 
 ## D.3 Pembaruan aliran dan residual
 
@@ -764,27 +766,27 @@ Baris yang panjang dipenggal secara visual agar muat pada PDF. Untuk menjalankan
 
 | Bagian | Berkas R | Isi |
 | --- | --- | --- |
-| G.1 | Kode/lib/antrian_mmc.R | Fungsi M/M/c dan verifikasi birth-death |
-| G.2 | Kode/09_teori_antrian.R | Perhitungan antrean, what-if, tabel, dan grafik sensitivitas |
-| G.3 | Kode/14_bandingkan_data_antrian.R | Audit data sekunder, contoh 30 kejadian, dan visualisasi |
-| G.4 | Kode/04_pilih_titik_cikarang.R | Pemilihan titik dan peta lokasi |
-| G.5 | Kode/05_susun_edges_cikarang.R | Perhitungan bobot jalan dan pembentukan koridor |
-| G.6 | Kode/06_visualisasi_edges_cikarang.R | Tabel dan peta jaringan koridor |
-| G.7 | Kode/07_dijkstra_cikarang.R | Iterasi Dijkstra, verifikasi, tabel, dan peta rute |
-| G.8 | Kode/08_alternatif_whatif_cikarang.R | Rute alternatif, penutupan jalan, tabel, dan peta |
-| G.9 | Kode/15_siapkan_maximum_flow.R | Kapasitas armada dan diagram jaringan awal |
-| G.10 | Kode/lib/edmonds_karp.R | Edmonds-Karp, residual, konservasi, dan enumerasi cut |
-| G.11 | Kode/16_maximum_flow.R | Maximum Flow, verifikasi, what-if, tabel, dan diagram |
-| G.12 | Kode/17_rumus_laporan.R | Rendering persamaan matematika |
-| G.13 | Kode/00_periksa_lingkungan.R | Pemeriksaan lingkungan R |
-| G.14 | Kode/02_ambil_data_cikarang.R | Pengambilan snapshot OSM |
-| G.15 | Kode/03_periksa_data_cikarang.R | Audit snapshot OSM |
-| G.16 | Kode/10_ambil_sumber_antrian_cikarang.R | Pengambilan sumber antrean lokal |
-| G.17 | Kode/13_ambil_callcenter_pembanding.R | Pengambilan sumber pembanding bank |
+| G.1 | [Kode/lib/antrian_mmc.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/antrian_mmc.R) | Fungsi M/M/c dan verifikasi birth-death |
+| G.2 | [Kode/09_teori_antrian.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/09_teori_antrian.R) | Perhitungan antrean, what-if, tabel, dan grafik sensitivitas |
+| G.3 | [Kode/14_bandingkan_data_antrian.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/14_bandingkan_data_antrian.R) | Audit data sekunder, contoh 30 kejadian, dan visualisasi |
+| G.4 | [Kode/04_pilih_titik_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/04_pilih_titik_cikarang.R) | Pemilihan titik dan peta lokasi |
+| G.5 | [Kode/05_susun_edges_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/05_susun_edges_cikarang.R) | Perhitungan bobot jalan dan pembentukan koridor |
+| G.6 | [Kode/06_visualisasi_edges_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/06_visualisasi_edges_cikarang.R) | Tabel dan peta jaringan koridor |
+| G.7 | [Kode/07_dijkstra_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/07_dijkstra_cikarang.R) | Iterasi Dijkstra, verifikasi, tabel, dan peta rute |
+| G.8 | [Kode/08_alternatif_whatif_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/08_alternatif_whatif_cikarang.R) | Rute alternatif, penutupan jalan, tabel, dan peta |
+| G.9 | [Kode/15_siapkan_maximum_flow.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/15_siapkan_maximum_flow.R) | Kapasitas armada dan diagram jaringan awal |
+| G.10 | [Kode/lib/edmonds_karp.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/edmonds_karp.R) | Edmonds-Karp, residual, konservasi, dan enumerasi cut |
+| G.11 | [Kode/16_maximum_flow.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/16_maximum_flow.R) | Maximum Flow, verifikasi, what-if, tabel, dan diagram |
+| G.12 | [Kode/17_rumus_laporan.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/17_rumus_laporan.R) | Rendering persamaan matematika |
+| G.13 | [Kode/00_periksa_lingkungan.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/00_periksa_lingkungan.R) | Pemeriksaan lingkungan R |
+| G.14 | [Kode/02_ambil_data_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/02_ambil_data_cikarang.R) | Pengambilan snapshot OSM |
+| G.15 | [Kode/03_periksa_data_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/03_periksa_data_cikarang.R) | Audit snapshot OSM |
+| G.16 | [Kode/10_ambil_sumber_antrian_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/10_ambil_sumber_antrian_cikarang.R) | Pengambilan sumber antrean lokal |
+| G.17 | [Kode/13_ambil_callcenter_pembanding.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/13_ambil_callcenter_pembanding.R) | Pengambilan sumber pembanding bank |
 
 ## G.1 Fungsi M/M/c dan verifikasi birth-death
 
-Berkas: Kode/lib/antrian_mmc.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/lib/antrian_mmc.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/antrian_mmc.R). Kode sumber asli ditampilkan berikut.
 
 **In [1]**
 
@@ -853,7 +855,7 @@ Selesai tanpa output teks; fungsi/objek telah tersedia.
 
 ## G.2 Perhitungan antrean, what-if, tabel, dan grafik sensitivitas
 
-Berkas: Kode/09_teori_antrian.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/09_teori_antrian.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/09_teori_antrian.R). Kode sumber asli ditampilkan berikut.
 
 **In [2]**
 
@@ -981,7 +983,7 @@ NA pada model tidak stabil berarti indikator stasioner tidak tersedia.
 
 ## G.3 Audit data sekunder, contoh 30 kejadian, dan visualisasi
 
-Berkas: Kode/14_bandingkan_data_antrian.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/14_bandingkan_data_antrian.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/14_bandingkan_data_antrian.R). Kode sumber asli ditampilkan berikut.
 
 **In [3]**
 
@@ -1161,7 +1163,7 @@ Bank pembanding:
 
 ## G.4 Pemilihan titik dan peta lokasi
 
-Berkas: Kode/04_pilih_titik_cikarang.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/04_pilih_titik_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/04_pilih_titik_cikarang.R). Kode sumber asli ditampilkan berikut.
 
 **In [4]**
 
@@ -1284,7 +1286,7 @@ Peta menunjukkan posisi; belum memuat rute, jarak, atau hasil Dijkstra.
 
 ## G.5 Perhitungan bobot jalan dan pembentukan koridor
 
-Berkas: Kode/05_susun_edges_cikarang.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/05_susun_edges_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/05_susun_edges_cikarang.R). Kode sumber asli ditampilkan berikut.
 
 **In [5]**
 
@@ -1499,7 +1501,7 @@ Jarak tersimpan tanpa pembulatan. Dijkstra A-H pada graf delapan titik belum dij
 
 ## G.6 Tabel dan peta jaringan koridor
 
-Berkas: Kode/06_visualisasi_edges_cikarang.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/06_visualisasi_edges_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/06_visualisasi_edges_cikarang.R). Kode sumber asli ditampilkan berikut.
 
 **In [6]**
 
@@ -1598,7 +1600,7 @@ Ringkasan CSV, tabel PNG, dan peta koridor disimpan.
 
 ## G.7 Iterasi Dijkstra, verifikasi, tabel, dan peta rute
 
-Berkas: Kode/07_dijkstra_cikarang.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/07_dijkstra_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/07_dijkstra_cikarang.R). Kode sumber asli ditampilkan berikut.
 
 **In [7]**
 
@@ -1803,7 +1805,7 @@ Rute igraph: A -> F -> H
 
 ## G.8 Rute alternatif, penutupan jalan, tabel, dan peta
 
-Berkas: Kode/08_alternatif_whatif_cikarang.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/08_alternatif_whatif_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/08_alternatif_whatif_cikarang.R). Kode sumber asli ditampilkan berikut.
 
 **In [8]**
 
@@ -2046,7 +2048,7 @@ Koridor awal yang memakai segmen itu: FH
 
 ## G.9 Kapasitas armada dan diagram jaringan awal
 
-Berkas: Kode/15_siapkan_maximum_flow.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/15_siapkan_maximum_flow.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/15_siapkan_maximum_flow.R). Kode sumber asli ditampilkan berikut.
 
 **In [9]**
 
@@ -2123,7 +2125,7 @@ Belum menghitung maximum flow. Seluruh input kapasitas berstatus asumsi perencan
 
 ## G.10 Edmonds-Karp, residual, konservasi, dan enumerasi cut
 
-Berkas: Kode/lib/edmonds_karp.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/lib/edmonds_karp.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/edmonds_karp.R). Kode sumber asli ditampilkan berikut.
 
 **In [10]**
 
@@ -2231,7 +2233,7 @@ Selesai tanpa output teks; fungsi/objek telah tersedia.
 
 ## G.11 Maximum Flow, verifikasi, what-if, tabel, dan diagram
 
-Berkas: Kode/16_maximum_flow.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/16_maximum_flow.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/16_maximum_flow.R). Kode sumber asli ditampilkan berikut.
 
 **In [11]**
 
@@ -2429,7 +2431,7 @@ What-if:
 
 ## G.12 Rendering persamaan matematika
 
-Berkas: Kode/17_rumus_laporan.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/17_rumus_laporan.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/17_rumus_laporan.R). Kode sumber asli ditampilkan berikut.
 
 **In [12]**
 
@@ -2473,7 +2475,7 @@ Persamaan laporan selesai dirender.
 
 ## G.13 Pemeriksaan lingkungan R
 
-Berkas: Kode/00_periksa_lingkungan.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/00_periksa_lingkungan.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/00_periksa_lingkungan.R). Kode sumber asli ditampilkan berikut.
 
 **In [13]**
 
@@ -2521,7 +2523,7 @@ Pemeriksaan selesai. Status paket dan informasi sesi tersimpan di Hasil/Pemeriks
 
 ## G.14 Pengambilan snapshot OSM
 
-Berkas: Kode/02_ambil_data_cikarang.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/02_ambil_data_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/02_ambil_data_cikarang.R). Kode sumber asli ditampilkan berikut.
 
 ```r
 # Unduh data sekunder publik OpenStreetMap melalui Overpass.
@@ -2598,7 +2600,7 @@ Cell pengambilan sumber ini tidak dijalankan ulang karena memakai arsip data yan
 
 ## G.15 Audit snapshot OSM
 
-Berkas: Kode/03_periksa_data_cikarang.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/03_periksa_data_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/03_periksa_data_cikarang.R). Kode sumber asli ditampilkan berikut.
 
 **In [14]**
 
@@ -2687,7 +2689,7 @@ Kandidat belum merupakan 6-10 titik final. Jarak dan rute belum dihitung.
 
 ## G.16 Pengambilan sumber antrean lokal
 
-Berkas: Kode/10_ambil_sumber_antrian_cikarang.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/10_ambil_sumber_antrian_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/10_ambil_sumber_antrian_cikarang.R). Kode sumber asli ditampilkan berikut.
 
 **In [15]**
 
@@ -2745,7 +2747,7 @@ MD5: 02902d0f010f640f5d966c3d397bad9d
 
 ## G.17 Pengambilan sumber pembanding bank
 
-Berkas: Kode/13_ambil_callcenter_pembanding.R. Kode sumber asli ditampilkan berikut.
+Berkas: [Kode/13_ambil_callcenter_pembanding.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/13_ambil_callcenter_pembanding.R). Kode sumber asli ditampilkan berikut.
 
 **In [16]**
 
@@ -2808,3 +2810,87 @@ Arsip lokal tersedia; unduhan hanya dilakukan jika berkas belum ada.
  documentation.pdf       35223 97447cfe17363a13fd99a8de2b863893
 Isi log mentah tidak ditampilkan karena memuat kolom identitas.
 ```
+
+# LAMPIRAN H. TAUTAN GITHUB DATASET DAN SELURUH SKRIP R
+
+[Buka repositori GitHub proyek](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS). Klik Lihat untuk membuka halaman berkas dan Unduh untuk berkas aslinya. Tautan mengikuti cabang main dan membutuhkan koneksi internet.
+
+CSV kecil umumnya dapat dipratinjau pada GitHub. CSV/JSON berukuran besar mungkin perlu diunduh; RDS adalah berkas R yang dibuka dengan readRDS(), bukan tabel pratinjau browser. Data sekunder dan dokumen sumber tetap mengikuti atribusi serta batas penggunaan pada laporan. Log bank mentah beridentitas tidak dipublikasikan.
+
+## H.1 Dataset dan dokumen pendukung
+
+**Tabel H.1 Tautan dataset dan dokumen pendukung (1/3)**
+
+| Berkas | GitHub | Berkas asli |
+| --- | --- | --- |
+| [Data/Olahan/Cikarang/Edges_koridor.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/Edges_koridor.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/Edges_koridor.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/Edges_koridor.csv) |
+| [Data/Olahan/Cikarang/Nodes_8_titik.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/Nodes_8_titik.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/Nodes_8_titik.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/Nodes_8_titik.csv) |
+| [Data/Olahan/Cikarang/audit_restriction.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/audit_restriction.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/audit_restriction.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/audit_restriction.csv) |
+| [Data/Olahan/Cikarang/audit_saringan_jalan.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/audit_saringan_jalan.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/audit_saringan_jalan.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/audit_saringan_jalan.csv) |
+| [Data/Olahan/Cikarang/inventaris_jalan.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/inventaris_jalan.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/inventaris_jalan.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/inventaris_jalan.csv) |
+| [Data/Olahan/Cikarang/jaringan_koridor.rds](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/jaringan_koridor.rds) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/jaringan_koridor.rds) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/jaringan_koridor.rds) |
+| [Data/Olahan/Cikarang/jejak_segmen_edges.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/jejak_segmen_edges.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/jejak_segmen_edges.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/jejak_segmen_edges.csv) |
+| [Data/Olahan/Cikarang/kandidat_lokasi.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/kandidat_lokasi.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/kandidat_lokasi.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/kandidat_lokasi.csv) |
+| [Data/Olahan/Cikarang/koridor_tidak_tersedia.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/koridor_tidak_tersedia.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/koridor_tidak_tersedia.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/koridor_tidak_tersedia.csv) |
+| [Data/Olahan/Cikarang/rancangan_koridor.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/rancangan_koridor.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Cikarang/rancangan_koridor.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Cikarang/rancangan_koridor.csv) |
+| [Data/Olahan/Maximum_Flow/kapasitas_usulan.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Maximum_Flow/kapasitas_usulan.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Maximum_Flow/kapasitas_usulan.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Maximum_Flow/kapasitas_usulan.csv) |
+| [Data/Olahan/Teori_Antrian/anonymous_bank_november_tanpa_identitas.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Teori_Antrian/anonymous_bank_november_tanpa_identitas.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Teori_Antrian/anonymous_bank_november_tanpa_identitas.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Teori_Antrian/anonymous_bank_november_tanpa_identitas.csv) |
+
+**Tabel H.1 Tautan dataset dan dokumen pendukung (2/3)**
+
+| Berkas | GitHub | Berkas asli |
+| --- | --- | --- |
+| [Data/Olahan/Teori_Antrian/contoh_30_kejadian_bank.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Teori_Antrian/contoh_30_kejadian_bank.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Teori_Antrian/contoh_30_kejadian_bank.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Teori_Antrian/contoh_30_kejadian_bank.csv) |
+| [Data/Olahan/Teori_Antrian/kohor_bank_1999_11_09_12_13_PS.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Teori_Antrian/kohor_bank_1999_11_09_12_13_PS.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Olahan/Teori_Antrian/kohor_bank_1999_11_09_12_13_PS.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Olahan/Teori_Antrian/kohor_bank_1999_11_09_12_13_PS.csv) |
+| [Data/Referensi/Cikarang/01_kandidat_lokasi.json](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/01_kandidat_lokasi.json) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/01_kandidat_lokasi.json) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/01_kandidat_lokasi.json) |
+| [Data/Referensi/Cikarang/01_kandidat_lokasi.overpassql](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/01_kandidat_lokasi.overpassql) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/01_kandidat_lokasi.overpassql) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/01_kandidat_lokasi.overpassql) |
+| [Data/Referensi/Cikarang/01_kandidat_lokasi_metadata.json](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/01_kandidat_lokasi_metadata.json) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/01_kandidat_lokasi_metadata.json) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/01_kandidat_lokasi_metadata.json) |
+| [Data/Referensi/Cikarang/02_jaringan_jalan.json](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/02_jaringan_jalan.json) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/02_jaringan_jalan.json) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/02_jaringan_jalan.json) |
+| [Data/Referensi/Cikarang/02_jaringan_jalan.overpassql](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/02_jaringan_jalan.overpassql) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/02_jaringan_jalan.overpassql) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/02_jaringan_jalan.overpassql) |
+| [Data/Referensi/Cikarang/02_jaringan_jalan_metadata.json](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/02_jaringan_jalan_metadata.json) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/02_jaringan_jalan_metadata.json) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/02_jaringan_jalan_metadata.json) |
+| [Data/Referensi/Cikarang/PANDUAN_PENGAMBILAN.md](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/PANDUAN_PENGAMBILAN.md) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/PANDUAN_PENGAMBILAN.md) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/PANDUAN_PENGAMBILAN.md) |
+| [Data/Referensi/Cikarang/sumber_verifikasi.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/sumber_verifikasi.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Cikarang/sumber_verifikasi.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Cikarang/sumber_verifikasi.csv) |
+| [Data/Referensi/Maximum_Flow/asumsi_armada_usulan.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Maximum_Flow/asumsi_armada_usulan.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Maximum_Flow/asumsi_armada_usulan.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Maximum_Flow/asumsi_armada_usulan.csv) |
+| [Data/Referensi/Maximum_Flow/nodes_usulan.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Maximum_Flow/nodes_usulan.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Maximum_Flow/nodes_usulan.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Maximum_Flow/nodes_usulan.csv) |
+
+**Tabel H.1 Tautan dataset dan dokumen pendukung (3/3)**
+
+| Berkas | GitHub | Berkas asli |
+| --- | --- | --- |
+| [Data/Referensi/Teori_Antrian/Anonymous_Bank/documentation.pdf](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/Anonymous_Bank/documentation.pdf) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/Anonymous_Bank/documentation.pdf) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/Anonymous_Bank/documentation.pdf) |
+| [Data/Referensi/Teori_Antrian/Anonymous_Bank/metadata_unduhan.json](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/Anonymous_Bank/metadata_unduhan.json) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/Anonymous_Bank/metadata_unduhan.json) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/Anonymous_Bank/metadata_unduhan.json) |
+| [Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/Hoerunisa_Sukanta_2021.pdf](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/Hoerunisa_Sukanta_2021.pdf) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/Hoerunisa_Sukanta_2021.pdf) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/Hoerunisa_Sukanta_2021.pdf) |
+| [Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/bukti_halaman_14.png](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/bukti_halaman_14.png) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/bukti_halaman_14.png) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/bukti_halaman_14.png) |
+| [Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/kedatangan_interval.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/kedatangan_interval.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/kedatangan_interval.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/kedatangan_interval.csv) |
+| [Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/metadata_sumber.json](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/metadata_sumber.json) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/metadata_sumber.json) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/metadata_sumber.json) |
+| [Data/Referensi/Teori_Antrian/SUMBER.md](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SUMBER.md) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/SUMBER.md) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/SUMBER.md) |
+| [Data/Referensi/Teori_Antrian/parameter_skenario.csv](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/parameter_skenario.csv) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Data/Referensi/Teori_Antrian/parameter_skenario.csv) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Data/Referensi/Teori_Antrian/parameter_skenario.csv) |
+
+## H.2 Seluruh skrip R
+
+**Tabel H.2 Tautan seluruh skrip r**
+
+| Berkas | GitHub | Berkas asli |
+| --- | --- | --- |
+| [Kode/00_periksa_lingkungan.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/00_periksa_lingkungan.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/00_periksa_lingkungan.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/00_periksa_lingkungan.R) |
+| [Kode/02_ambil_data_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/02_ambil_data_cikarang.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/02_ambil_data_cikarang.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/02_ambil_data_cikarang.R) |
+| [Kode/03_periksa_data_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/03_periksa_data_cikarang.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/03_periksa_data_cikarang.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/03_periksa_data_cikarang.R) |
+| [Kode/04_pilih_titik_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/04_pilih_titik_cikarang.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/04_pilih_titik_cikarang.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/04_pilih_titik_cikarang.R) |
+| [Kode/05_susun_edges_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/05_susun_edges_cikarang.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/05_susun_edges_cikarang.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/05_susun_edges_cikarang.R) |
+| [Kode/06_visualisasi_edges_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/06_visualisasi_edges_cikarang.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/06_visualisasi_edges_cikarang.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/06_visualisasi_edges_cikarang.R) |
+| [Kode/07_dijkstra_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/07_dijkstra_cikarang.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/07_dijkstra_cikarang.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/07_dijkstra_cikarang.R) |
+| [Kode/08_alternatif_whatif_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/08_alternatif_whatif_cikarang.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/08_alternatif_whatif_cikarang.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/08_alternatif_whatif_cikarang.R) |
+| [Kode/09_teori_antrian.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/09_teori_antrian.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/09_teori_antrian.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/09_teori_antrian.R) |
+| [Kode/10_ambil_sumber_antrian_cikarang.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/10_ambil_sumber_antrian_cikarang.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/10_ambil_sumber_antrian_cikarang.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/10_ambil_sumber_antrian_cikarang.R) |
+| [Kode/11_ambil_data_pembanding_antrian.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/11_ambil_data_pembanding_antrian.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/11_ambil_data_pembanding_antrian.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/11_ambil_data_pembanding_antrian.R) |
+| [Kode/12_audit_data_sekunder_antrian.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/12_audit_data_sekunder_antrian.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/12_audit_data_sekunder_antrian.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/12_audit_data_sekunder_antrian.R) |
+| [Kode/13_ambil_callcenter_pembanding.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/13_ambil_callcenter_pembanding.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/13_ambil_callcenter_pembanding.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/13_ambil_callcenter_pembanding.R) |
+| [Kode/14_bandingkan_data_antrian.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/14_bandingkan_data_antrian.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/14_bandingkan_data_antrian.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/14_bandingkan_data_antrian.R) |
+| [Kode/15_siapkan_maximum_flow.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/15_siapkan_maximum_flow.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/15_siapkan_maximum_flow.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/15_siapkan_maximum_flow.R) |
+| [Kode/16_maximum_flow.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/16_maximum_flow.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/16_maximum_flow.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/16_maximum_flow.R) |
+| [Kode/17_rumus_laporan.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/17_rumus_laporan.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/17_rumus_laporan.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/17_rumus_laporan.R) |
+| [Kode/19_jalankan_cells_R.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/19_jalankan_cells_R.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/19_jalankan_cells_R.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/19_jalankan_cells_R.R) |
+| [Kode/lib/antrian_mmc.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/antrian_mmc.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/antrian_mmc.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/lib/antrian_mmc.R) |
+| [Kode/lib/edmonds_karp.R](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/edmonds_karp.R) | [Lihat](https://github.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/blob/main/Kode/lib/edmonds_karp.R) | [Unduh](https://raw.githubusercontent.com/caroldupinopereira-cmyk/ANALISIS-DAN-OPTIMASI-SISTEM-BERDASARKAN-STUDI-KASUS/main/Kode/lib/edmonds_karp.R) |
+
+Skrip 11–12 merupakan audit kandidat Nigeria yang tidak dipakai pada analisis utama. Tautannya disertakan sebagai kelengkapan arsip kode, bukan rekomendasi menjalankannya dalam alur utama.
