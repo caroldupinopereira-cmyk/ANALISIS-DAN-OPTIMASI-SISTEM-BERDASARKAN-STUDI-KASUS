@@ -7,9 +7,9 @@ Proyek analisis Teori Antrian, Shortest Path, dan Maximum Flow menggunakan R.
 
 Identitas: **Carol Dupino Pereira**, NIM **52250051**, Program Studi Sains Data, **Institut Teknologi Sains Bandung**. Dosen: **Bakti Siregar, M.Sc., CDS.**
 
-- [Laporan PDF](Laporan/Laporan_Operasi_Riset_Carol_Dupino_Pereira.pdf): 86 halaman, termasuk cell kode R dan output pada Lampiran G.
+- [Laporan PDF](Laporan/Laporan_Operasi_Riset_Carol_Dupino_Pereira_Revisi.pdf): 87 halaman, termasuk cell kode R dan output pada Lampiran G.
 - [Notebook HTML](Laporan/Notebook_Operasi_Riset.html): unduh lalu buka di browser; kode dapat dilipat, output teks dan gambar sudah tertanam.
-- [Notebook IPYNB](Laporan/Notebook_Operasi_Riset.ipynb): 14 cell R dengan output aktual; eksekusi ulang melalui Jupyter membutuhkan kernel R/IRkernel.
+- [Notebook IPYNB](Laporan/Notebook_Operasi_Riset.ipynb): 16 cell R dengan output aktual; eksekusi ulang melalui Jupyter membutuhkan kernel R/IRkernel.
 - [Naskah Markdown](Laporan/Laporan_Operasi_Riset_Carol_Dupino_Pereira.md): versi yang dapat diedit.
 
 Output direkam dengan `Kode/19_jalankan_cells_R.R`; HTML/IPYNB dibangun dengan `Kode/20_buat_notebook.py`, dan PDF melalui `Kode/18_susun_laporan.py`. Eksekusi R menghasilkan ulang angka utama yang sama: Wq 16 dan 0,761905 menit; rute A-F-H 11,068709 km; maximum flow skenario armada 18 unit/hari.
@@ -79,6 +79,8 @@ Maximum Flow skenario armada selesai menggunakan `Kode/16_maximum_flow.R`: 18 un
 Hasil parameter tugas dan skenario armada tidak diklaim sebagai pengamatan atau kapasitas aktual Cikarang. Draf laporan BAB I-VI, jawaban reflektif, referensi, lampiran, dan deklarasi AI telah disusun. Presentasi belum dibuat; tinjauan pribadi dan tanda tangan penulis masih diperlukan.
 
 
-Draf laporan individu (86 halaman) tersedia di `Laporan/Laporan_Operasi_Riset_Carol_Dupino_Pereira.pdf`; naskah yang dapat diedit memiliki nama sama dengan ekstensi `.md`. Identitas tersimpan di `Laporan/identitas.json`. Susun ulang persamaan dengan `Kode/17_rumus_laporan.R`, lalu bangun PDF/Markdown dengan `Kode/18_susun_laporan.py` (Python dengan reportlab dan Pillow). Pemeriksaan angka utama dan catatan tinjauan tersedia di `Laporan/manifest_laporan.json` dan `Laporan/Catatan_tinjauan.md`.
+Draf laporan individu (87 halaman) tersedia di `Laporan/Laporan_Operasi_Riset_Carol_Dupino_Pereira_Revisi.pdf`; naskah yang dapat diedit memiliki nama sama dengan ekstensi `.md`. Identitas tersimpan di `Laporan/identitas.json`. Susun ulang persamaan dengan `Kode/17_rumus_laporan.R`, lalu bangun PDF/Markdown dengan `Kode/18_susun_laporan.py` (Python dengan reportlab dan Pillow). Pemeriksaan angka utama dan catatan tinjauan tersedia di `Laporan/manifest_laporan.json` dan `Laporan/Catatan_tinjauan.md`.
 
 Lampiran G menampilkan kode R lengkap dari 17 berkas yang dipakai untuk perhitungan, verifikasi, visualisasi, dan penyiapan sumber. Rujukan kode ditambahkan pada tabel dan gambar analisis. Blok kode pada Markdown sama dengan berkas .R asli; baris panjang dalam PDF dipenggal untuk tampilan.
+
+Revisi cover: tulisan draf dihapus dari cover dan nama kampus ditulis kapital. G.16 dan G.17 kini memuat cell kode serta output validasi sumber yang benar-benar dijalankan. PDF dengan akhiran `_Revisi.pdf` adalah versi terkini; PDF tanpa akhiran tersebut merupakan versi sebelumnya.

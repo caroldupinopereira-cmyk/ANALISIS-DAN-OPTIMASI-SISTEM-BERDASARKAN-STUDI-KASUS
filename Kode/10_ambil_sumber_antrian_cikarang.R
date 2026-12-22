@@ -31,3 +31,10 @@ if (!file.exists(dest)) {
   if (!file.exists(dest)) stop(paste(errors, collapse = "\n"))
 }
 cat("Sumber PDF tersedia:", dest, "\n")
+
+# Validasi arsip lokal dan tampilkan bukti ketersediaan sumber.
+con <- file(dest, "rb"); signature <- rawToChar(readBin(con, "raw", n=5)); close(con)
+stopifnot(signature == "%PDF-")
+cat("Validasi format PDF:", signature, "\n")
+cat("Ukuran berkas (byte):", file.info(dest)$size, "\n")
+cat("MD5:", unname(tools::md5sum(dest)), "\n")

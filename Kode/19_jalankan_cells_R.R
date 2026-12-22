@@ -7,11 +7,15 @@ paths <- c("Kode/lib/antrian_mmc.R", "Kode/09_teori_antrian.R",
  "Kode/07_dijkstra_cikarang.R", "Kode/08_alternatif_whatif_cikarang.R",
  "Kode/15_siapkan_maximum_flow.R", "Kode/lib/edmonds_karp.R",
  "Kode/16_maximum_flow.R", "Kode/17_rumus_laporan.R",
- "Kode/00_periksa_lingkungan.R", "Kode/03_periksa_data_cikarang.R")
-outputs <- list()
+ "Kode/00_periksa_lingkungan.R", "Kode/03_periksa_data_cikarang.R",
+ "Kode/10_ambil_sumber_antrian_cikarang.R", "Kode/13_ambil_callcenter_pembanding.R")
+only_sources <- "--sumber" %in% commandArgs(trailingOnly=TRUE)
+outputs <- if (only_sources && file.exists("Laporan/output_cells_R.json"))
+ jsonlite::read_json("Laporan/output_cells_R.json", simplifyVector=FALSE) else list()
 cell_env <- new.env(parent=globalenv())
 for (i in seq_along(paths)) {
  path <- paths[i]
+ if (only_sources && !path %in% tail(paths,2)) next
  pngs <- function() c(list.files("Hasil",pattern="[.]png$",recursive=TRUE,full.names=TRUE),
   list.files("Laporan/assets/rumus",pattern="[.]png$",full.names=TRUE))
  before <- pngs(); times <- setNames(as.numeric(file.info(before)$mtime),before)

@@ -37,4 +37,10 @@ for (job in jobs) {
 }
 if (length(metadata)) jsonlite::write_json(metadata, file.path(folder, "metadata_unduhan.json"), pretty = TRUE, auto_unbox = TRUE)
 cat("Log dan dokumentasi tersedia.\n")
-cat(readLines(file.path(folder, "november.txt"), n = 3), sep = "\n")
+# Tampilkan ringkasan berkas tanpa ID pelanggan atau nama petugas.
+files <- file.path(folder, c("november.txt", "documentation.pdf"))
+stopifnot(all(file.exists(files)))
+cat("Arsip lokal tersedia; unduhan hanya dilakukan jika berkas belum ada.\n")
+print(data.frame(berkas=basename(files), ukuran_byte=file.info(files)$size,
+  md5=unname(tools::md5sum(files))), row.names=FALSE)
+cat("Isi log mentah tidak ditampilkan karena memuat kolom identitas.\n")

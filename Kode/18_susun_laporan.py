@@ -483,8 +483,8 @@ story += [Spacer(1,20*mm),para('ANALISIS DAN OPTIMASI SISTEM\nBERDASARKAN STUDI 
           para(ID['nama'],'CoverT'),para('NIM '+ID['nim'],'CoverSmall'),Spacer(1,13*mm),
           para('Mata Kuliah: '+ID['mata_kuliah'],'CoverSmall'),para('Dosen pengampu: '+ID['dosen'],'CoverSmall'),
           Spacer(1,15*mm),para('PROGRAM STUDI '+ID['program_studi'].upper(),'CoverSmall'),
-          para(ID['institusi'],'CoverSmall'),para(ID['tahun'],'CoverSmall'),Spacer(1,9*mm),
-          para(ID['status'],'CoverSmall'),PageBreak()]
+          para(ID['institusi'].upper(),'CoverSmall'),para(ID['tahun'],'CoverSmall'),Spacer(1,9*mm),
+          PageBreak()]
 md=['# Analisis dan Optimasi Sistem Berdasarkan Studi Kasus','','![Logo ITSB](assets/logo_ITSB.jpeg)','',
     f"**{ID['nama']} — NIM {ID['nim']}**",f"{ID['program_studi']}, {ID['institusi']}",
     f"Dosen: {ID['dosen']}",f"Status: {ID['status']}",'']
@@ -548,7 +548,7 @@ for block in B:
         story.append(Paragraph(value,styles['RefT']));md += [text+(' '+url if url else ''),'']
 
 (OUT/'Laporan_Operasi_Riset_Carol_Dupino_Pereira.md').write_text('\n'.join(md),encoding='utf-8')
-pdf=OUT/'Laporan_Operasi_Riset_Carol_Dupino_Pereira.pdf'
+pdf=OUT/'Laporan_Operasi_Riset_Carol_Dupino_Pereira_Revisi.pdf'
 Report(pdf).multiBuild(story)
 manifest={'nama':ID['nama'],'nim':ID['nim'],'status':ID['status'],
  'PDF':str(pdf.relative_to(ROOT)),'chapters':6,'appendices':7,'full_R_scripts':len(CODE_FILES),

@@ -1572,4 +1572,96 @@ Nama kandidat (maksimum 20):
 [15] &quot;Pabrik&quot;                            &quot;Pabrik&quot;                           
 [17] &quot;Kawasan Industri Jababeka 3&quot;       &quot;Kawasan Industri Jababeka 2&quot;      
 [19] &quot;Kawasan Industri Jababeka 5&quot;       &quot;PLTGU Bekasi Power&quot;               
-Kandidat belum merupakan 6-10 titik final. Jarak dan rute belum dihitung.</pre></section></html>
+Kandidat belum merupakan 6-10 titik final. Jarak dan rute belum dihitung.</pre></section><section id="cell-15"><h2>Kode/10_ambil_sumber_antrian_cikarang.R</h2><div class="label">In [15] · R</div><details open><summary>Kode — klik untuk melipat/membuka</summary><pre class="input"><code># Arsip sumber sekunder lokal; simpan URL yang benar-benar berhasil.
+stopifnot(file.exists(&quot;Operasi_Riset.Rproj&quot;), requireNamespace(&quot;curl&quot;, quietly = TRUE),
+          requireNamespace(&quot;jsonlite&quot;, quietly = TRUE))
+folder &lt;- &quot;Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong&quot;
+dir.create(folder, recursive = TRUE, showWarnings = FALSE)
+dest &lt;- file.path(folder, &quot;Hoerunisa_Sukanta_2021.pdf&quot;)
+urls &lt;- c(&quot;https://ejournal.unis.ac.id/index.php/UNISTEK/article/download/1202/921&quot;,
+          &quot;https://scispace.com/pdf/penerapan-model-antrian-multi-channel-single-phase-pada-spbu-4njtnaybf8.pdf&quot;)
+if (!file.exists(dest)) {
+  errors &lt;- character()
+  for (url in urls) {
+    tmp &lt;- tempfile(tmpdir = folder, fileext = &quot;.pdf&quot;)
+    ok &lt;- tryCatch({
+      handle &lt;- curl::new_handle(timeout = 60, connecttimeout = 15, followlocation = TRUE)
+      response &lt;- curl::curl_fetch_disk(url, tmp, handle = handle)
+      stopifnot(response$status_code == 200)
+      con &lt;- file(tmp, &quot;rb&quot;); signature &lt;- rawToChar(readBin(con, &quot;raw&quot;, n = 5)); close(con)
+      stopifnot(signature == &quot;%PDF-&quot;)
+      stopifnot(file.rename(tmp, dest))
+      jsonlite::write_json(list(judul = &quot;Penerapan Model Antrian Multi Channel-Single Phase pada SPBU Sempu Jurong Cikarang Utara&quot;,
+        penulis = c(&quot;Ica Hoerunisa&quot;, &quot;Sukanta&quot;), tahun = 2021,
+        doi = &quot;10.33592/unistek.v8i1.1202&quot;, url_download = url,
+        retrieved_utc = format(Sys.time(), tz = &quot;UTC&quot;, usetz = TRUE),
+        md5 = unname(tools::md5sum(dest))),
+        file.path(folder, &quot;metadata_sumber.json&quot;), pretty = TRUE, auto_unbox = TRUE)
+      TRUE
+    }, error = function(e) { errors &lt;&lt;- c(errors, paste(url, conditionMessage(e))); FALSE })
+    if (file.exists(tmp)) unlink(tmp)
+    if (ok) break
+  }
+  if (!file.exists(dest)) stop(paste(errors, collapse = &quot;\n&quot;))
+}
+cat(&quot;Sumber PDF tersedia:&quot;, dest, &quot;\n&quot;)
+
+# Validasi arsip lokal dan tampilkan bukti ketersediaan sumber.
+con &lt;- file(dest, &quot;rb&quot;); signature &lt;- rawToChar(readBin(con, &quot;raw&quot;, n=5)); close(con)
+stopifnot(signature == &quot;%PDF-&quot;)
+cat(&quot;Validasi format PDF:&quot;, signature, &quot;\n&quot;)
+cat(&quot;Ukuran berkas (byte):&quot;, file.info(dest)$size, &quot;\n&quot;)
+cat(&quot;MD5:&quot;, unname(tools::md5sum(dest)), &quot;\n&quot;)</code></pre></details><div class="label out">Out [15]</div><pre class="output">Sumber PDF tersedia: Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/Hoerunisa_Sukanta_2021.pdf 
+Validasi format PDF: %PDF- 
+Ukuran berkas (byte): 392572 
+MD5: 02902d0f010f640f5d966c3d397bad9d </pre></section><section id="cell-16"><h2>Kode/13_ambil_callcenter_pembanding.R</h2><div class="label">In [16] · R</div><details open><summary>Kode — klik untuk melipat/membuka</summary><pre class="input"><code># Log November 1999; sumber utama Technion, mirror publik bila server utama gagal.
+stopifnot(file.exists(&quot;Operasi_Riset.Rproj&quot;), requireNamespace(&quot;curl&quot;, quietly = TRUE), requireNamespace(&quot;jsonlite&quot;, quietly = TRUE))
+folder &lt;- &quot;Data/Referensi/Teori_Antrian/Anonymous_Bank&quot;
+dir.create(folder, recursive = TRUE, showWarnings = FALSE)
+jobs &lt;- list(
+  list(file = &quot;november.txt&quot;, urls = c(
+    &quot;https://serveng.technion.ac.il/files/Homeworks/callcenterdata/november.txt&quot;,
+    &quot;https://raw.githubusercontent.com/Rajesh-Nair/Call-centre-timeseries-data-analysis/main/data/november.txt&quot;)),
+  list(file = &quot;documentation.pdf&quot;, urls = c(
+    &quot;https://serveng.technion.ac.il/files/Homeworks/callcenterdata/documentation.pdf&quot;,
+    &quot;https://raw.githubusercontent.com/Rajesh-Nair/Call-centre-timeseries-data-analysis/main/data/documentation.pdf&quot;)))
+metadata &lt;- list()
+for (job in jobs) {
+  dest &lt;- file.path(folder, job$file)
+  if (file.exists(dest)) next
+  for (url in job$urls) {
+    tmp &lt;- tempfile(tmpdir = folder)
+    ok &lt;- tryCatch({
+      res &lt;- curl::curl_fetch_disk(url, tmp, handle = curl::new_handle(timeout = 60, connecttimeout = 15, followlocation = TRUE))
+      stopifnot(res$status_code == 200)
+      if (grepl(&quot;pdf$&quot;, job$file)) {
+        con &lt;- file(tmp, &quot;rb&quot;); sig &lt;- rawToChar(readBin(con, &quot;raw&quot;, 5)); close(con)
+        stopifnot(sig == &quot;%PDF-&quot;)
+      } else {
+        first &lt;- readLines(tmp, n = 3, warn = FALSE)
+        stopifnot(length(first) &gt;= 2, !any(grepl(&quot;&lt;html|&lt;!DOCTYPE&quot;, first, ignore.case = TRUE)))
+      }
+      stopifnot(file.rename(tmp, dest))
+      metadata[[length(metadata)+1]] &lt;- list(file = job$file, url_download = url,
+        retrieved_utc = format(Sys.time(), tz = &quot;UTC&quot;, usetz = TRUE), md5 = unname(tools::md5sum(dest)))
+      TRUE
+    }, error = function(e) { cat(&quot;Sumber belum berhasil:&quot;, url, &quot;\n&quot;); FALSE })
+    if (file.exists(tmp)) unlink(tmp)
+    if (ok) break
+  }
+  if (!file.exists(dest)) stop(&quot;Belum berhasil mengunduh &quot;, job$file)
+}
+if (length(metadata)) jsonlite::write_json(metadata, file.path(folder, &quot;metadata_unduhan.json&quot;), pretty = TRUE, auto_unbox = TRUE)
+cat(&quot;Log dan dokumentasi tersedia.\n&quot;)
+# Tampilkan ringkasan berkas tanpa ID pelanggan atau nama petugas.
+files &lt;- file.path(folder, c(&quot;november.txt&quot;, &quot;documentation.pdf&quot;))
+stopifnot(all(file.exists(files)))
+cat(&quot;Arsip lokal tersedia; unduhan hanya dilakukan jika berkas belum ada.\n&quot;)
+print(data.frame(berkas=basename(files), ukuran_byte=file.info(files)$size,
+  md5=unname(tools::md5sum(files))), row.names=FALSE)
+cat(&quot;Isi log mentah tidak ditampilkan karena memuat kolom identitas.\n&quot;)</code></pre></details><div class="label out">Out [16]</div><pre class="output">Log dan dokumentasi tersedia.
+Arsip lokal tersedia; unduhan hanya dilakukan jika berkas belum ada.
+            berkas ukuran_byte                              md5
+      november.txt     4240161 423bc941963e02e89232da82fde84d4b
+ documentation.pdf       35223 97447cfe17363a13fd99a8de2b863893
+Isi log mentah tidak ditampilkan karena memuat kolom identitas.</pre></section></html>

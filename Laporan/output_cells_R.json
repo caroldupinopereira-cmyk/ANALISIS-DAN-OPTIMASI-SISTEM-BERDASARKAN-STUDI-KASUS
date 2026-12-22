@@ -102,5 +102,15 @@
     "execution_count": 14,
     "text": "           pemeriksaan jumlah\n        Kandidat objek    232\n      Kandidat bernama     49\n             Way jalan  11992\n         Node geometri  62883\n Referensi node hilang      0\n    Relasi restriction     13\nNama kandidat (maksimum 20):\n [1] \"Dynaplast DP06 Cikarang\"           \"PT. PRASTIWAHYU TUNAS ENGINEERING\"\n [3] \"PT Nissin Foods Indonesia\"         \"Sat Cikarang\"                     \n [5] \"PT. Chemco Harapan Nusantara\"      \"PT Samsung Electronic Indonesia\"  \n [7] \"Kao Indonesia\"                     \"Pabrik\"                           \n [9] \"Pabrik\"                            \"Pabrik\"                           \n[11] \"Pabrik\"                            \"Pabrik\"                           \n[13] \"Pabrik\"                            \"Pabrik\"                           \n[15] \"Pabrik\"                            \"Pabrik\"                           \n[17] \"Kawasan Industri Jababeka 3\"       \"Kawasan Industri Jababeka 2\"      \n[19] \"Kawasan Industri Jababeka 5\"       \"PLTGU Bekasi Power\"               \nKandidat belum merupakan 6-10 titik final. Jarak dan rute belum dihitung.",
     "images": []
+  },
+  "Kode/10_ambil_sumber_antrian_cikarang.R": {
+    "execution_count": 15,
+    "text": "Sumber PDF tersedia: Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/Hoerunisa_Sukanta_2021.pdf \nValidasi format PDF: %PDF- \nUkuran berkas (byte): 392572 \nMD5: 02902d0f010f640f5d966c3d397bad9d ",
+    "images": []
+  },
+  "Kode/13_ambil_callcenter_pembanding.R": {
+    "execution_count": 16,
+    "text": "Log dan dokumentasi tersedia.\nArsip lokal tersedia; unduhan hanya dilakukan jika berkas belum ada.\n            berkas ukuran_byte                              md5\n      november.txt     4240161 423bc941963e02e89232da82fde84d4b\n documentation.pdf       35223 97447cfe17363a13fd99a8de2b863893\nIsi log mentah tidak ditampilkan karena memuat kolom identitas.",
+    "images": []
   }
 }

@@ -2689,6 +2689,8 @@ Kandidat belum merupakan 6-10 titik final. Jarak dan rute belum dihitung.
 
 Berkas: Kode/10_ambil_sumber_antrian_cikarang.R. Kode sumber asli ditampilkan berikut.
 
+**In [15]**
+
 ```r
 # Arsip sumber sekunder lokal; simpan URL yang benar-benar berhasil.
 stopifnot(file.exists("Operasi_Riset.Rproj"), requireNamespace("curl", quietly = TRUE),
@@ -2723,13 +2725,29 @@ if (!file.exists(dest)) {
   if (!file.exists(dest)) stop(paste(errors, collapse = "\n"))
 }
 cat("Sumber PDF tersedia:", dest, "\n")
+
+# Validasi arsip lokal dan tampilkan bukti ketersediaan sumber.
+con <- file(dest, "rb"); signature <- rawToChar(readBin(con, "raw", n=5)); close(con)
+stopifnot(signature == "%PDF-")
+cat("Validasi format PDF:", signature, "\n")
+cat("Ukuran berkas (byte):", file.info(dest)$size, "\n")
+cat("MD5:", unname(tools::md5sum(dest)), "\n")
 ```
 
-Cell pengambilan sumber ini tidak dijalankan ulang karena memakai arsip data yang sudah tersedia; tidak ada output eksekusi baru yang ditampilkan.
+**Out [15]**
+
+```text
+Sumber PDF tersedia: Data/Referensi/Teori_Antrian/SPBU_Sempu_Jurong/Hoerunisa_Sukanta_2021.pdf 
+Validasi format PDF: %PDF- 
+Ukuran berkas (byte): 392572 
+MD5: 02902d0f010f640f5d966c3d397bad9d 
+```
 
 ## G.17 Pengambilan sumber pembanding bank
 
 Berkas: Kode/13_ambil_callcenter_pembanding.R. Kode sumber asli ditampilkan berikut.
+
+**In [16]**
 
 ```r
 # Log November 1999; sumber utama Technion, mirror publik bila server utama gagal.
@@ -2771,7 +2789,22 @@ for (job in jobs) {
 }
 if (length(metadata)) jsonlite::write_json(metadata, file.path(folder, "metadata_unduhan.json"), pretty = TRUE, auto_unbox = TRUE)
 cat("Log dan dokumentasi tersedia.\n")
-cat(readLines(file.path(folder, "november.txt"), n = 3), sep = "\n")
+# Tampilkan ringkasan berkas tanpa ID pelanggan atau nama petugas.
+files <- file.path(folder, c("november.txt", "documentation.pdf"))
+stopifnot(all(file.exists(files)))
+cat("Arsip lokal tersedia; unduhan hanya dilakukan jika berkas belum ada.\n")
+print(data.frame(berkas=basename(files), ukuran_byte=file.info(files)$size,
+  md5=unname(tools::md5sum(files))), row.names=FALSE)
+cat("Isi log mentah tidak ditampilkan karena memuat kolom identitas.\n")
 ```
 
-Cell pengambilan sumber ini tidak dijalankan ulang karena memakai arsip data yang sudah tersedia; tidak ada output eksekusi baru yang ditampilkan.
+**Out [16]**
+
+```text
+Log dan dokumentasi tersedia.
+Arsip lokal tersedia; unduhan hanya dilakukan jika berkas belum ada.
+            berkas ukuran_byte                              md5
+      november.txt     4240161 423bc941963e02e89232da82fde84d4b
+ documentation.pdf       35223 97447cfe17363a13fd99a8de2b863893
+Isi log mentah tidak ditampilkan karena memuat kolom identitas.
+```
